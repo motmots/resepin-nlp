@@ -1,0 +1,61 @@
+# Kredit foto
+
+Foto ilustrasi dari Wikimedia Commons, dipotong 4:3 dan dikecilkan. Bukan foto resep Cookpad aslinya.
+
+- `ayam-bakar.webp`: [File:Ayam bakar.jpg](https://commons.wikimedia.org/wiki/File:Ayam_bakar.jpg), Nisa usrifatul, CC BY-SA 4.0
+- `ayam-goreng.webp`: [File:Ayam Goreng Kremes.jpg](https://commons.wikimedia.org/wiki/File:Ayam_Goreng_Kremes.jpg), Happywu, CC0
+- `bakso.webp`: [File:Bakso Indonesian Meatball Soup from Solo.jpg](https://commons.wikimedia.org/wiki/File:Bakso_Indonesian_Meatball_Soup_from_Solo.jpg), Bajinra, CC0
+- `balado.webp`: [File:Nasi ramas lauk ubi balado ayam goren.JPG](https://commons.wikimedia.org/wiki/File:Nasi_ramas_lauk_ubi_balado_ayam_goren.JPG), Midori, CC BY 3.0
+- `cumi.webp`: [File:Ikan Bakar dan Cumi Goreng.jpg](https://commons.wikimedia.org/wiki/File:Ikan_Bakar_dan_Cumi_Goreng.jpg), Alocasia34, CC BY 4.0
+- `dimsum.webp`: [File:Siomay Bandung.jpg](https://commons.wikimedia.org/wiki/File:Siomay_Bandung.jpg), Gunawan Kartapranata, CC BY-SA 4.0
+- `geprek.webp`: [File:Ayam Geprek Uyat.jpg](https://commons.wikimedia.org/wiki/File:Ayam_Geprek_Uyat.jpg), Supardisahabu, CC BY-SA 4.0
+- `gulai.webp`: [File:Gulai kambing masakan Padang.JPG](https://commons.wikimedia.org/wiki/File:Gulai_kambing_masakan_Padang.JPG), Midori, CC BY 3.0
+- `iga.webp`: [File:Nasi Bakar dan Iga Bakar.jpg](https://commons.wikimedia.org/wiki/File:Nasi_Bakar_dan_Iga_Bakar.jpg), Cendy00, CC BY 4.0
+- `ikan.webp`: [File:Goreng ikan merah Palopo.JPG](https://commons.wikimedia.org/wiki/File:Goreng_ikan_merah_Palopo.JPG), Midori, CC BY 3.0
+- `ikan-bakar.webp`: [File:Ikan kakap bakar madu.JPG](https://commons.wikimedia.org/wiki/File:Ikan_kakap_bakar_madu.JPG), Midori, CC BY 3.0
+- `ikan-kuah.webp`: [File:Kepala Ikan Tenggiri Asam Pedas Terung.jpg](https://commons.wikimedia.org/wiki/File:Kepala_Ikan_Tenggiri_Asam_Pedas_Terung.jpg), Mdsheth1986, CC BY-SA 4.0
+- `k-ayam.webp`: [File:Ayam penyet.JPG](https://commons.wikimedia.org/wiki/File:Ayam_penyet.JPG), D.W. Fisher-Freberg, CC BY-SA 3.0
+- `k-ikan.webp`: [File:Pecel Lele 1.JPG](https://commons.wikimedia.org/wiki/File:Pecel_Lele_1.JPG), Gunawan Kartapranata, CC BY-SA 4.0
+- `k-kambing.webp`: [File:Gulai kambing masakan Padang.JPG](https://commons.wikimedia.org/wiki/File:Gulai_kambing_masakan_Padang.JPG), Midori, CC BY 3.0
+- `k-sapi.webp`: [File:Beef dish, Eltville.jpg](https://commons.wikimedia.org/wiki/File:Beef_dish,_Eltville.jpg), Gerda Arendt, CC0
+- `k-seafood.webp`: [File:Udang balado masakan Padang.jpg](https://commons.wikimedia.org/wiki/File:Udang_balado_masakan_Padang.jpg), Midori, CC BY 3.0
+- `k-tahu.webp`: [File:Tahu Goreng.jpg](https://commons.wikimedia.org/wiki/File:Tahu_Goreng.jpg), Supardisahabu, CC BY-SA 4.0
+- `k-telur.webp`: [File:Telur Balado 101417.jpg](https://commons.wikimedia.org/wiki/File:Telur_Balado_101417.jpg), Abdul Hanif Arromy, CC BY 4.0
+- `k-tempe.webp`: [File:Tempe Goreng.jpg](https://commons.wikimedia.org/wiki/File:Tempe_Goreng.jpg), Fido Cahya, CC BY-SA 4.0
+- `k-umum.webp`: [File:Nasi campur, Ubud, Indonesia.jpg](https://commons.wikimedia.org/wiki/File:Nasi_campur,_Ubud,_Indonesia.jpg), Vyacheslav Argenberg, CC BY 4.0
+- `kacang-panjang.webp`: [File:Tumis kangkung Makassar.JPG](https://commons.wikimedia.org/wiki/File:Tumis_kangkung_Makassar.JPG), Midori, CC BY 3.0
+- `kecap.webp`: [File:Ayam Kecap 4.jpg](https://commons.wikimedia.org/wiki/File:Ayam_Kecap_4.jpg), Gunawan Kartapranata, CC BY-SA 4.0
+- `kepiting.webp`: [File:Kepiting saus padang.jpg](https://commons.wikimedia.org/wiki/File:Kepiting_saus_padang.jpg), M Toegiono from Tokyo, Japan, CC BY 2.0
+- `lada-hitam.webp`: [File:Beef Steak in Black Pepper Sauce.jpg](https://commons.wikimedia.org/wiki/File:Beef_Steak_in_Black_Pepper_Sauce.jpg), Ceeseven, CC BY-SA 4.0
+- `martabak.webp`: [File:MartabakTelur.JPG](https://commons.wikimedia.org/wiki/File:MartabakTelur.JPG), Sakurai Midori, CC BY-SA 3.0
+- `mendoan.webp`: [File:Tempe mendoan fried tempeh.jpg](https://commons.wikimedia.org/wiki/File:Tempe_mendoan_fried_tempeh.jpg), Sakurai Midori, CC BY-SA 3.0
+- `mie.webp`: [File:Mie Goreng Natra Bintan.jpg](https://commons.wikimedia.org/wiki/File:Mie_Goreng_Natra_Bintan.jpg), Jpatokal, CC BY-SA 4.0
+- `nasi-goreng.webp`: [File:Nasi Goreng Telur Balado.jpg](https://commons.wikimedia.org/wiki/File:Nasi_Goreng_Telur_Balado.jpg), Indonesiagood, CC BY 4.0
+- `nasi-kebuli.webp`: [File:Nasi Kebuli Jakarta.JPG](https://commons.wikimedia.org/wiki/File:Nasi_Kebuli_Jakarta.JPG), Gunawan Kartapranata, CC BY-SA 3.0
+- `nugget.webp`: [File:Chicken katsu curry rice - Korpan 2023-08-23.jpg](https://commons.wikimedia.org/wiki/File:Chicken_katsu_curry_rice_-_Korpan_2023-08-23.jpg), Andy Li, CC0
+- `opor.webp`: [File:Opor Ayam Telur Pindang.JPG](https://commons.wikimedia.org/wiki/File:Opor_Ayam_Telur_Pindang.JPG), Sakurai Midori, CC BY 3.0
+- `orak-arik.webp`: [File:Scrambled eggs on toast - Joe's Cafe 2024-04-14.jpg](https://commons.wikimedia.org/wiki/File:Scrambled_eggs_on_toast_-_Joe%27s_Cafe_2024-04-14.jpg), Andy Li, CC0
+- `orek-tempe.webp`: [File:Tempe Orek.jpg](https://commons.wikimedia.org/wiki/File:Tempe_Orek.jpg), Indonesiagood, CC BY 4.0
+- `pepes.webp`: [File:Pepes ikan emas (pais lauk mas) Sunda.jpg](https://commons.wikimedia.org/wiki/File:Pepes_ikan_emas_(pais_lauk_mas)_Sunda.jpg), Gunawan Kartapranata, CC BY-SA 3.0
+- `perkedel.webp`: [File:Perkedel kentang.JPG](https://commons.wikimedia.org/wiki/File:Perkedel_kentang.JPG), Sakurai Midori, CC BY-SA 3.0
+- `rendang.webp`: [File:Lamb rendang.jpg](https://commons.wikimedia.org/wiki/File:Lamb_rendang.jpg), tanpa nama, CC BY-SA 2.0
+- `sapo-tahu.webp`: [File:Sapo Tahu 1.jpg](https://commons.wikimedia.org/wiki/File:Sapo_Tahu_1.jpg), Gunawan Kartapranata, CC BY-SA 4.0
+- `sate.webp`: [File:Sate kambing dan nasi.jpg](https://commons.wikimedia.org/wiki/File:Sate_kambing_dan_nasi.jpg), Orangescale Studio from Jogjakarta, Indonesia, CC BY-SA 2.0
+- `semur.webp`: [File:Semur Daging Kentang.JPG](https://commons.wikimedia.org/wiki/File:Semur_Daging_Kentang.JPG), Gunawan Kartapranata, CC BY-SA 3.0
+- `sop.webp`: [File:Sop Buntut Oxtail soup.jpg](https://commons.wikimedia.org/wiki/File:Sop_Buntut_Oxtail_soup.jpg), Yasmina Haryono, CC BY-SA 2.0
+- `sop-iga.webp`: [File:Sop Iga 2.jpg](https://commons.wikimedia.org/wiki/File:Sop_Iga_2.jpg), Aqilla Rahmi, CC BY 4.0
+- `soto.webp`: [File:Soto ayam.JPG](https://commons.wikimedia.org/wiki/File:Soto_ayam.JPG), Sakurai Midori, CC BY-SA 3.0
+- `steak.webp`: [File:Beef steak (11888070325).jpg](https://commons.wikimedia.org/wiki/File:Beef_steak_(11888070325).jpg), pelican from Tokyo, Japan, CC BY-SA 2.0
+- `tahu-goreng.webp`: [File:Tahu Goreng.jpg](https://commons.wikimedia.org/wiki/File:Tahu_Goreng.jpg), Supardisahabu, CC BY-SA 4.0
+- `tahu-isi.webp`: [File:Tahu isi goreng plus cabe rawit.jpg](https://commons.wikimedia.org/wiki/File:Tahu_isi_goreng_plus_cabe_rawit.jpg), Gunawan Kartapranata, CC BY-SA 3.0
+- `telur-balado.webp`: [File:Telur Balado 101417.jpg](https://commons.wikimedia.org/wiki/File:Telur_Balado_101417.jpg), Abdul Hanif Arromy, CC BY 4.0
+- `telur-ceplok.webp`: [File:Wien 20150820 121835.jpg](https://commons.wikimedia.org/wiki/File:Wien_20150820_121835.jpg), eugrus, CC BY-SA 3.0
+- `telur-dadar.webp`: [File:FoodOmelete.jpg](https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg), Renee Comet (photographer), Public domain
+- `telur-kecap.webp`: [File:Telur pindang.JPG](https://commons.wikimedia.org/wiki/File:Telur_pindang.JPG), Midori, CC BY 3.0
+- `tempe-bacem.webp`: [File:Tempe bacem lauk soto Pak Marto.JPG](https://commons.wikimedia.org/wiki/File:Tempe_bacem_lauk_soto_Pak_Marto.JPG), Midori, CC BY 3.0
+- `teriyaki.webp`: [File:Bowl of Teriyaki chicken and beef YakinikuCNE.jpg](https://commons.wikimedia.org/wiki/File:Bowl_of_Teriyaki_chicken_and_beef_YakinikuCNE.jpg), CNEcija12345, CC BY-SA 4.0
+- `tongkol.webp`: [File:Tongkol Balado 101508.jpg](https://commons.wikimedia.org/wiki/File:Tongkol_Balado_101508.jpg), Abdul Hanif Arromy, CC BY 4.0
+- `tongseng.webp`: [File:Tongseng Sapi.jpg](https://commons.wikimedia.org/wiki/File:Tongseng_Sapi.jpg), Irhanz, CC BY-SA 4.0
+- `udang.webp`: [File:Udang Tumis Bawang Putih Cili.jpg](https://commons.wikimedia.org/wiki/File:Udang_Tumis_Bawang_Putih_Cili.jpg), Mdsheth1986, CC BY-SA 4.0
+- `udang-saus.webp`: [File:Udang Asam Manis.jpg](https://commons.wikimedia.org/wiki/File:Udang_Asam_Manis.jpg), Supardisahabu, CC BY-SA 4.0
+- `udang-tepung.webp`: [File:Udang Goreng Tepung Daun Kari.jpg](https://commons.wikimedia.org/wiki/File:Udang_Goreng_Tepung_Daun_Kari.jpg), Andrianika, CC BY-SA 4.0

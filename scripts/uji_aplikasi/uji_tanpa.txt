@@ -1,0 +1,18 @@
+OK    tidak dipakai | kalo ga ada merica gimana? 
+OK    tidak dipakai 2 | aku ga punya bawang bombay, gimana dong? 
+OK    netral | aku ga punya bawang bombay, gimana dong? 
+OK    netral bumbu | ga ada garam nih, gapapa? 
+OK    utama | saya tidak punya ayam, gimana? 
+OK    utama judul | aku ga punya mentega, adanya margarin 
+OK    opsional | aku ga punya cabai rawit 
+OK    campur | aku ga punya merica dan bawang bombay 
+OK    alergi | aku alergi udang 
+OK    alergi aman | aku alergi udang 
+OK    belum pilih | aku gaada saus tiram 
+OK    minta resep | ada resep tanpa bawang bombay? 
+OK    nomor | resep nomor 1 bisa tanpa saus tiram? 
+OK    nomor tak dipakai | resep nomor 1 bisa tanpa santan? 
+OK    habis | aku ga punya telur 
+15 dari 15
+resep lain -> LAINNYA True 5
+habis lalu ide lagi -> Bahan yang kamu sebut sudah habis nih. Coba sebutkan bahan lain yang kamu punya 

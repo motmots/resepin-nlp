@@ -1,0 +1,22 @@
+kelompok,n soal,model,patuh,grounded,detik (median),terpotong
+A daftar,20,gemma3:4b,0.75,1.0,8.38,0.0
+A daftar,20,gemini-3.5-flash-lite,1.0,1.0,2.2,0.0
+A daftar,20,qwen2.5:7b,0.65,1.0,14.915,0.0
+A jebakan,10,gemma3:4b,0.1,0.3,7.52,0.0
+A jebakan,10,gemini-3.5-flash-lite,1.0,1.0,4.605,0.0
+A jebakan,10,qwen2.5:7b,0.0,0.8,12.755,0.0
+B pengantar,18,gemma3:4b,0.889,1.0,4.15,0.0
+B pengantar,18,gemini-3.5-flash-lite,1.0,1.0,1.885,0.0
+B pengantar,18,qwen2.5:7b,0.556,0.944,5.88,0.0
+B takaran,15,gemma3:4b,1.0,1.0,3.8,0.0
+B takaran,15,gemini-3.5-flash-lite,0.867,1.0,3.98,0.0
+B takaran,15,qwen2.5:7b,0.667,1.0,6.05,0.0
+B tanpa_bahan,18,gemma3:4b,0.444,1.0,4.53,0.0
+B tanpa_bahan,18,gemini-3.5-flash-lite,1.0,1.0,2.435,0.0
+B tanpa_bahan,18,qwen2.5:7b,0.0,1.0,6.535,0.0
+B umum,21,gemma3:4b,0.905,1.0,4.6,0.0
+B umum,21,gemini-3.5-flash-lite,1.0,1.0,1.81,0.0
+B umum,21,qwen2.5:7b,1.0,1.0,7.64,0.0
+Semua,102,gemma3:4b,0.725,0.931,4.525,0.0
+Semua,102,gemini-3.5-flash-lite,0.98,1.0,2.4,0.0
+Semua,102,qwen2.5:7b,0.529,0.971,6.97,0.0

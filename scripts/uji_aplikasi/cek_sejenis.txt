@@ -1,0 +1,53 @@
+Ayam goreng mentega 7360 | ['ayam', 'goreng', 'mentega'] 22 | ayam 100%*; bawang bombay 86%; kecap manis 77%; mentega 41%*; garam 73%; gula pasir 32%; jeruk nipis 45%; lemon 14%
+Sayur lombok (lodeh tempe) 8294 | ['lodeh', 'tempe'] 21 | tempe 100%*; cabai hijau 29%; cabai rawit 62%; bawang merah 95%; bawang putih 95%; lengkuas 95%; pete 10%; daun salam 62%; garam 86%; gula pasir 57%; santan 95%; air 38%
+Semur telur tahu kentang 659 | ['semur', 'tahu', 'telur'] 41 | telur 85%*; kentang 27%*; tahu 100%*; garam 88%; merica 78%; gula pasir 46%; penyedap 49%; kecap manis 90%; minyak goreng 32%; air 56%; kemiri 76%; bawang putih 100%; bawang merah 98%
+Opor ayam broiler 33 | ['ayam', 'opor'] 63 | ayam 92%*; serai 84%; daun salam 90%; daun jeruk 60%; lengkuas 79%; santan 79%; air 32%; bawang merah 95%; bawang putih 95%; kemiri 87%; jahe 75%; kunyit 83%; ketumbar 76%; merica 67%; penyedap 48%; gula pasir 57%; garam 79%
+Rendang daging sapi 943 | ['daging', 'rendang', 'sapi'] 34 | daging sapi 97%*; santan 71%; serai 82%; daun kunyit 35%; daun salam 74%; cabai merah 76%; cabai rawit 44%; bawang merah 97%; bawang putih 100%; jintan 24%; adas 3%; pala 32%; cengkeh 29%; kemiri 59%; ketumbar 56%; merica 50%; jahe 68%; kunyit 50%; lengkuas 82%; garam 91%; gula pasir 62%
+Tempe kering 7115 | ['kering', 'tempe'] 117 | bawang merah 94%; bawang putih 96%; kecap manis 42%; tempe 95%*; garam 87%
+
+Pindang Udang                                      [] 0
+Udang rebus saus madu #homemadebylita              [] 0
+Egg Drop Soup with Scallop #ketopad_CP_telur       [] 0
+Telur bumbu merah                                  ['merah', 'telur'] 15
+Udang Tumis Sayur                                  ['sayur', 'udang'] 49
+Udang rebus mentega                                [] 0
+Semur kentang telur                                ['kentang', 'semur', 'telur'] 21
+Tumis labu Siam tempe                              ['tempe', 'tumis'] 216
+Perkedel tahu                                      ['perkedel', 'tahu'] 80
+Chicken Fire Wings Recheese                        ['chicken', 'wings'] 19
+Tumis Bok Choy Dg Sosis Ikan Tuna                  ['ikan', 'tumis'] 29
+Becek Kambing                                      [] 0
+Sate Kambing tanpa dibakar #kitaberbagi            ['kambing', 'sate'] 260
+Tongseng iga kambing #memasakitumudah              ['kambing', 'tongseng'] 247
+Suwir tongkol pedas                                ['suwir', 'tongkol'] 51
+Sambal teri + tempe                                ['sambal', 'tempe', 'teri'] 20
+Nasi goreng udang                                  ['goreng', 'nasi', 'udang'] 25
+Gulai kambing                                      ['gulai', 'kambing'] 111
+Semur merah daging kambing                         ['kambing', 'semur'] 22
+Cah Udang                                          ['cah', 'udang'] 33
+Ikan tongkol suwir pedas                           [] 0
+Cloud Egg Cheese #Ketopad_CP_Telur                 [] 0
+Nugget ayam simpel                                 ['ayam', 'nugget'] 49
+Udang teriyaki                                     [] 0
+🍲 Gulai sapi kentang 🍵                             ['gulai', 'sapi'] 32
+Kailan cah Ayam Penyet                             ['ayam', 'penyet'] 17
+Soto Ayam Kuah Santan                              ['ayam', 'soto'] 60
+Beef Yakiniku ala RHpawonalit                      ['beef', 'yakiniku'] 21
+Udang saos tomat pedas                             [] 0
+Roti bakar sosis dan telur                         [] 0
+Sop daging ala pak min #kitaberbagi                ['daging', 'sup'] 83
+Ayam bakar suka-suka                               ['ayam', 'bakar'] 59
+Pecel sayuran gorengan tahu isi & bakwan sayur     ['pecel'] 33
+Telur balado                                       ['balado', 'telur'] 213
+Udang goreng tepung                                ['goreng', 'tepung', 'udang'] 59
+Pindang Bandeng                                    ['bandeng', 'pindang'] 16
+Nasi Kebuli Iga Sapi masak rice cooker dan Acar    ['kebuli', 'sapi'] 17
+Beef balado                                        ['balado'] 503
+Pecak bandeng pedes dower ala bunda nay            ['pecak'] 24
+Tengkleng Solo#KitaBerbagi                         ['tengkleng'] 39
+Tempe mendoan Basah                                ['mendoan', 'tempe'] 105
+Sempol sapi                                        ['sempol'] 36
+Nasi goreng kambing & acar timun nanas wortel      ['goreng', 'kambing', 'nasi'] 82
+Tempe, Tahu & Telur Bumbu Bali                     ['tahu', 'telur', 'tempe'] 23
+Nuget Ayam Wortel                                  ['ayam', 'wortel'] 37
+tanpa pembanding 12.0% median 39

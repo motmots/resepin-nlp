@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{src/**,data/kamus_bahan.csv,data/pengganti_bahan.csv,data/pengganti_bahan_cek.xlsx,data/processed/recipes_clean.csv,data/processed/recipes_fitur.csv}",
+      "maxDuration": 60,
+      "memory": 1024
+    }
+  },
+  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index" }]
+}

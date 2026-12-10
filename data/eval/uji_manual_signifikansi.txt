@@ -1,0 +1,31 @@
+﻿tidak ada hasil: M45 ['Chatbot']
+tidak ada hasil: M52 ['Chatbot']
+tidak ada hasil: M59 ['Chatbot']
+hasil kurang dari 5: M57 Chatbot 1
+
+== nDCG@5 | Friedman chi2 = 77.34, p = 1.26e-14, n = 70
+Chatbot vs Embedding        selisih +0.292 | menang 49 seri 9 kalah 12 | p 0.0000 | Holm 0.0000
+Chatbot vs TF-IDF           selisih +0.237 | menang 47 seri 8 kalah 15 | p 0.0000 | Holm 0.0001
+Chatbot vs BM25             selisih +0.201 | menang 45 seri 14 kalah 11 | p 0.0000 | Holm 0.0002
+Chatbot vs BM25+Embedding   selisih +0.128 | menang 42 seri 13 kalah 15 | p 0.0011 | Holm 0.0033
+Chatbot vs BM25 bahan saja  selisih +0.064 | menang 31 seri 28 kalah 11 | p 0.0056 | Holm 0.0112
+Chatbot vs Coverage         selisih +0.048 | menang 24 seri 39 kalah 7 | p 0.0090 | Holm 0.0112
+
+== puas@5 | Friedman chi2 = 51.97, p = 1.89e-09, n = 70
+Chatbot vs Embedding        selisih +0.223 | menang 32 seri 35 kalah 3 | p 0.0000 | Holm 0.0000
+Chatbot vs TF-IDF           selisih +0.154 | menang 30 seri 32 kalah 8 | p 0.0004 | Holm 0.0019
+Chatbot vs BM25+Embedding   selisih +0.117 | menang 28 seri 35 kalah 7 | p 0.0005 | Holm 0.0020
+Chatbot vs BM25             selisih +0.143 | menang 27 seri 36 kalah 7 | p 0.0008 | Holm 0.0023
+Chatbot vs BM25 bahan saja  selisih +0.054 | menang 21 seri 40 kalah 9 | p 0.0667 | Holm 0.1334
+Chatbot vs Coverage         selisih +0.051 | menang 16 seri 48 kalah 6 | p 0.0860 | Holm 0.1334
+
+Chatbot nDCG 0:
+  M08 aku mau masak sapi, kol, dan brokoli tapi gamau yang pedes, ada ide?
+  M24 aku gamau pakai daging. cariin resep untuk yang sayuran enak
+  M29 ini lagi masak soto ayam, garamnya seberapa ya?
+  M43 bisa bikin dori saus asam manis tanpa susu/mentega ga? aku alergi susu. ada wortel sm paprika juga
+  M44 pecak ikan mas tuh gimana bikinnya? baru pertama kali nyoba
+  M45 tempe orek kering biar awet seminggu caranya gimana
+  M52 ada telur bebek 4 butir, pengen diolah yang beda selain didadar
+  M58 ini lagi bikin opor ayam, santannya berapa banyak ya buat setengah kilo ayam?
+  M59 mau masak semur tahu, kecap manisnya abis, bisa diganti apa?

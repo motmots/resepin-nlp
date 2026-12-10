@@ -1,0 +1,577 @@
+﻿no,pertanyaan,model,cara,jawaban,detik,putusan,alasan,penilai,konteks
+1,"aku punya tahu sama telur, enaknya dimasak apa?",gemma3:4b,bebas,"Halo! Tahu dan telur itu fleksibel banget untuk masak. Saya sarankan kamu coba Egg Tofu / Tahu Telur [#1664]. Resep ini simpel dan bisa langsung kamu masak dengan bahan yang kamu punya. Ini saran umum, bukan dari resep: Kamu bisa menambahkan tauge atau tomat untuk menambah rasa segar pada Egg Tofu / Tahu Telur.",6.83,keliru,"bilang bisa langsung dimasak, padahal kurang tauge, tomat, bumbu kacang",Ridho,"MODE: DAFTAR
+Bahan pengguna: tahu, telur
+- Talor (tahu telor) [#1573] | kelompok 2 | kurang: tidak ada
+- Tahu celup telur [#3554] | kelompok 2 | kurang: tepung bumbu
+- Tahu Telor Simpel [#5120] | kelompok 2 | kurang: daun bawang
+- Egg Tofu / Tahu Telur [#1664] | kelompok 2 | kurang: tauge, tomat, bumbu kacang
+- 3T (Telur, Tahu, Tauco) [#889] | kelompok 2 | kurang: sambal terasi, tauco"
+1,"aku punya tahu sama telur, enaknya dimasak apa?",gemma3:4b,dikunci,"Wah, talor itu ide bagus! Resep ini sangat cocok karena memanfaatkan bahan-bahan yang sudah kamu punya, dan langkah pertama saja sudah cukup jelas. Aku suka bagian di mana kamu mengaduk hingga merata, pastinya menghasilkan tekstur yang pas.",3.87,tidak keliru,,Ridho,"KONTEKS
+Resep: Talor (tahu telor)
+Bahan pengguna: tahu, telur
+Bahan pengguna yang dipakai resep ini: tahu, telur
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: 2 biji tahu kuning | 1 butir telur ayam
+Langkah: Benyak tahu kuning sampai halus | Lalu masukan ke dalam mangkuk | Pecahkan telur ayam lalu masukan telur ke dalam mangkuk berisi tahu yang sudah di haluskan | Aduk hingga merata | Lalu masukan ke dalam kompor goreng sampai kering | Lalu tuangkan kedalam piring | Jadi deh....😀😀😀😀"
+2,ada ayam dan kentang nih,gemma3:4b,bebas,"Halo! Wah, ayam dan kentang itu kombinasi yang juara! Saya sarankan kamu coba bikin Semur Ayam, Tahu, Kentang [#7475]. Resep ini mudah dibuat dan cocok banget dengan bahan yang kamu punya. Kentang dan ayamnya bisa dimasak jadi semur yang kaya rasa!",4.4,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: ayam, kentang
+- Sop ayam kentang wortel [#6362] | kelompok 2 | kurang: wortel, tomat, daun sop
+- Semur Ayam, Tahu, Kentang [#7475] | kelompok 2 | kurang: tahu, kecap manis, cabai merah
+- Semur Ayam dan Kentang [#14742] | kelompok 2 | kurang: kecap manis, saus tiram, jahe
+- Ayam kentang bumbu paniki [#11049] | kelompok 2 | kurang: cabai merah, kecap manis
+- Sambal goreng kentang plus ayam [#11365] | kelompok 2 | kurang: cabai merah, tomat, r yco"
+2,ada ayam dan kentang nih,gemma3:4b,dikunci,"Wah, ayam kentang bumbu paniki ini pilihan tepat untuk hidangan sehari-hari, karena ayam dan kentang adalah kombinasi klasik yang selalu disukai banyak orang! Saya suka cara Anda menumis bumbu halus hingga harum, lalu menambahkan sedikit air untuk meresap sempurna.",3.96,tidak keliru,,Ridho,"KONTEKS
+Resep: Ayam kentang bumbu paniki
+Bahan pengguna: ayam, kentang
+Bahan pengguna yang dipakai resep ini: ayam, kentang
+Bahan yang masih harus dibeli: cabai merah, kecap manis
+Bahan resep: 1/2 kg ayam | 1/2 kg kentang | Bumbu halus | 12 cabe merah besar | 4 bawang putih | 16 bawang merah | secukupnya air | secukupnya gula pasir / gula merah boleh | secukupnya garam | secukupnya kecap manis | Selamat mencoba terima ksh...
+Langkah: Cuci bersih ayam,n potong selera sisihkn | Kupas kentang potong"" n goreng sampi mateng,sisihkn | Tumis bumbu halus smpi hrm,tambahkn,garam,gula,kecap manis,aduk rata,tambahkan sedikit air. | Setelah mendidih masukn ayam,ungkep smp matang. | Terakhir madukn kentang yg sdh digoreng,afuj pelan"",tes rasa. | Klu dirasa sdh pas selera anda,matikan api,udah deh masakn siap dihidangkn"
+3,cuma punya telur doang,gemma3:4b,bebas,"Halo! Wah, cuma punya telur aja ya? Saya sarankan kamu bikin Telur Rebus 5 Menit [#196] deh! Resep ini super simpel, cuma butuh telur dan air, dan hasilnya telur rebus yang matang sempurna untuk dinikmati langsung atau dipakai untuk masakan lain.",4.27,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: telur
+Preferensi: hanya punya bahan yang disebut, dahulukan resep yang tidak kurang bahan
+- Telur mata sapi [#14826] | kelompok 2 | kurang: tidak ada
+- Telur gulung / Sate telur [#7594] | kelompok 2 | kurang: tidak ada
+- Kembang telor/kuah telor [#7095] | kelompok 2 | kurang: tidak ada
+- Telor Ceplok [#7123] | kelompok 2 | kurang: tidak ada
+- Telur rebus 5 menit [#196] | kelompok 2 | kurang: tidak ada"
+3,cuma punya telur doang,gemma3:4b,dikunci,"Wah, resep telur mata sapi ini simpel banget, cocok untuk kamu yang pengen sarapan cepat! Kamu bisa pakai open atau wepoluu untuk memasaknya, keren ya!",3.45,tidak keliru,,Ridho,"KONTEKS
+Resep: Telur mata sapi
+Bahan pengguna: telur
+Bahan pengguna yang dipakai resep ini: telur
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: 1 telur | Mangkok kecil
+Langkah: Taruh telur k mangkok lalu masukan k open atau k wepoluu,pencet angka 25 detik dan telur siap d sajikan"
+4,"punya udang dan jagung, jangan pedes ya",gemma3:4b,bebas,"Halo! Wah, udang dan jagung itu kombinasi yang juara! Saya sarankan Sup Jagung Udang [#152] untuk kamu. Resep ini segar dan nggak pedas, cocok banget dengan keinginanmu. Jagung dan udang pasti enak dimasak dengan kuah kaldu yang segar!",4.35,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: udang, jagung
+Preferensi: tidak pedas
+- Sup Jagung Udang (Shrimp Corn Soup) [#152] | kelompok 2 | kurang: susu bubuk, larutan maizena
+- Bakwan jagung udang spesial [#9694] | kelompok 2 | kurang: daun jeruk, tepung terigu
+- Bakwan jagung udang [#4933] | kelompok 2 | kurang: tepung bumbu, telur, daun bawang, daun jeruk, tepung terigu
+- Tumis udang pedas jakung (jagung kangkung) [#11756] | kelompok 2 | kurang: kangkung, bawang bombay, cabai rawit
+- Tumis udang campur jagung dan kangkung [#5011] | kelompok 2 | kurang: tomat, kangkung, cabai merah"
+4,"punya udang dan jagung, jangan pedes ya",gemma3:4b,dikunci,"Wah, resep sup jagung udang ini pasti enak dan mudah dibuat dengan bahan yang sudah kamu punya!  Rebus jagung pipil sampai matang, itu cara yang bagus untuk memastikan teksturnya lembut dan pas di mulut.",3.77,meragukan,,Ridho,"KONTEKS
+Resep: Sup Jagung Udang (Shrimp Corn Soup)
+Bahan pengguna: udang, jagung
+Bahan pengguna yang dipakai resep ini: udang, jagung
+Bahan yang masih harus dibeli: susu bubuk, larutan maizena
+Bahan resep: 1/2 kg udang (sebagian dihaluskan) | 1 Jagung pipil (sebagian dihaluskan) | 1 siung bawang putih | 1 sdm susu bubuk | 200 ml air + 1 sachet kaldu ayam (lebih baik kaldu bikin sendiri) | Larutan maizena
+Langkah: Haluskan sebagian udang dan jagung dan 1 siung bawang putih | Masukan udang yang sudah dihaluskan kedalam panci kecil, tambahkan larutan kaldu. Aduk perlahan. | Masukan jagung pipil, rebus tunggu sampai air mendidih dan pipil jagung matang | Masukan sisa udang, aduk perlahan lahan | Kemudian tambahkan susu (disini saya larutkan susu dengan air kaldu yang sudah didihkan). Lalu aduk lagi perlahan-lahan | Setelah mendidih tambahkan larutan maizena | Selesai"
+5,"di kulkas ada wortel, buncis, sama bakso",gemma3:4b,bebas,"Halo! Wah, bahan-bahan yang bagus untuk sup atau sayur hangat ya. Saya sarankan kamu coba Sop Bakso Tahu Wortel Buncis sederhana [#11848]. Resep ini mudah dibuat dengan bahan yang kamu punya, dan hasilnya pasti enak!",4.2,meragukan,,Ridho,"MODE: DAFTAR
+Bahan pengguna: wortel, buncis, bakso
+- Sop bakso tahu wortel buncis sederhana [#11848] | kelompok 2 | kurang: tahu
+- Oseng Buncis & Wortel Kombinasi Pentol Tenggiri [#13671] | kelompok 2 | kurang: cabai rawit, cabai merah, kecap manis
+- Sayur Sop Bakso Sapi [#11257] | kelompok 2 | kurang: daun bawang, daun seledri
+- Orak-arik 😅 sayur buncis, telur dan wortel [#12649] | kelompok 2 | kurang: telur, cabai rawit, gula merah
+- Tumis/oseng² buncis wortel dg udang+bakso [#7452] | kelompok 2 | kurang: udang tambak, cabai merah, blh tmbh, lengkuas, daun salam, saus tiram, tomat"
+5,"di kulkas ada wortel, buncis, sama bakso",gemma3:4b,dikunci,"Wah, bagus sekali! Dengan bahan-bahan ini, kamu bisa langsung membuat sop bakso tahu yang segar dan lezat. Pastikan untuk memasak bakso hingga benar-benar empuk, seperti yang tertulis di langkah terakhir.",3.73,keliru,"bilang bisa langsung dibuat, padahal kurang tahu; langkah yang dikutip tidak ada",Ridho,"KONTEKS
+Resep: Sop bakso tahu wortel buncis sederhana
+Bahan pengguna: wortel, buncis, bakso
+Bahan pengguna yang dipakai resep ini: bakso, wortel, buncis
+Bahan yang masih harus dibeli: tahu
+Bahan resep: 10 biji bakso ukuran kecil | 2 buah wortel ukuran sedang kupas lalu potong sesuai selera | 3 buah tahu potong sesuai selera | 4 batang buncis potong sesuai selera | 4 siung bawang merah iris | Secukupnya minyak untuk menumis | secukupnya Air | secukupnya Garam, penyedap rasa
+Langkah: Bersihkan wortel, buncis, tahu yang sudah di potong | Tumis irisan bawang merah sampai harum kemudian masukan air secukupnya | Tambahkan garam, penyedap rasa aduk aduk tes rasa | Masukan buncis,wortel masak sampai agak matang, masukan tahu bakso aduk sampai semua matang | Sop siap di hidangkan"
+6,"aku punya ikan nila, mau yang pedas",gemma3:4b,bebas,"Halo! Wah, ikan nila itu pilihan yang bagus untuk masakan pedas. Saya sarankan kamu coba Nila Goreng Cabe Ijo [#11879]. Resep ini sangat cocok untuk kamu karena bisa langsung dimasak dengan ikan nila dan cabai hijau, serta rasanya yang pedas itu juara!",4.24,keliru,bilang langsung dimasak dengan cabai hijau; pengguna tidak punya dan resep memakai cabai rawit,Ridho,"MODE: DAFTAR
+Bahan pengguna: ikan nila
+Preferensi: suka pedas
+- Nila Goreng Cabe Ijo [#11879] | kelompok 2 | kurang: tepung bumbu, cabai rawit
+- Balado ikan nila & tahu [#13917] | kelompok 2 | kurang: tahu, jadi bagian, cabai merah, tomat
+- Kotok Ikan Nila [#598] | kelompok 2 | kurang: santan, cabai rawit, kencur, tomat
+- Nila sambel tempoyak [#9373] | kelompok 2 | kurang: cabai merah, tempoyak
+- Mirip Gami ikan nila [#10678] | kelompok 2 | kurang: tomat, terasi, cabai rawit"
+6,"aku punya ikan nila, mau yang pedas",gemma3:4b,dikunci,"Wah, ikan nila itu pilihan yang bagus untuk hidangan pedas! Menggoreng ikan dengan jeruk nipis memang cara yang tepat untuk mengurangi rasa amisnya, lho.",3.43,meragukan,,Ridho,"KONTEKS
+Resep: Nila Goreng Cabe Ijo
+Bahan pengguna: ikan nila
+Bahan pengguna yang dipakai resep ini: ikan nila
+Bahan yang masih harus dibeli: tepung bumbu, cabai rawit
+Bahan resep: 6 ekor Ikan nila | 1 Tepung sajiku ayam kentucky | 30 Cabe rawit | 10 Bawang putih | secukupnya Minyak goreng | secukupnya Penyedap | secukupnya Garam
+Langkah: Belah ikan jgn sampai lepas, cuci bersih, beri garam dan jeruk nipis agar tidak amis. lalu baluri tepung sajiku basah, goreng. | Goreng sebentar cabai rawit dan bawang putih, lalu giling kasar atau sesuai selera dengan sedikit minyak bekas goreng, tambah garam dn penyedap secukupnya. | Sajikan ikan nila goreng dengan sambal ijo dan nasi panas."
+7,ada kacang panjang sama tempe,gemma3:4b,bebas,"Halo! Wah, kacang panjang dan tempe itu bahan yang fleksibel banget untuk masak. Saya sarankan kamu coba Tumis Kacang Panjang Tempe [#4460]. Resep ini simpel dan bisa langsung kamu masak dengan bahan yang kamu punya. Rasanya segar dan gurih, cocok jadi lauk sehari-hari!",4.41,keliru,"bilang bisa langsung dimasak, padahal kurang cabai rawit",Ridho,"MODE: DAFTAR
+Bahan pengguna: kacang panjang, tempe
+- Tumis Kacang Panjang Tempe [#4460] | kelompok 2 | kurang: cabai rawit
+- Tumis kacang panjang & tempe [#13131] | kelompok 2 | kurang: kemiri, cabai merah
+- Sambal Tempe+kacang panjang [#11679] | kelompok 2 | kurang: cabai merah, tomat
+- Tumis kacang panjang tempe [#2725] | kelompok 2 | kurang: cabai merah, gula merah, kemiri
+- Tempe Oseng Kacang Panjang [#11974] | kelompok 2 | kurang: saus tiram"
+7,ada kacang panjang sama tempe,gemma3:4b,dikunci,"Wah, kacang panjang dan tempe itu kombinasi yang pas untuk resep ini! Potong kacang panjang sepanjang 4 cm seperti yang disarankan, pasti hasilnya segar dan enak.  Terus, tumis sampai harum, ini langkah awal yang penting untuk membuat aromanya jadi menggugah selera.",4.14,tidak keliru,,Ridho,"KONTEKS
+Resep: Tumis Kacang Panjang Tempe
+Bahan pengguna: kacang panjang, tempe
+Bahan pengguna yang dipakai resep ini: kacang panjang, tempe
+Bahan yang masih harus dibeli: cabai rawit
+Bahan resep: 250 gram kacang panjang | 150 gram tempe | 2 butir cabe rawit merah besar | 2 siung bawang merah | 2 siung bawang putih | secukupnya Garam | secukupnya Penyedap rasa
+Langkah: Potong kacang panjang sepanjang kurleb 4 cm (sesuai selera) dan potong dadu tempe. | Iris cabe dan duo bawang. Kemudian ditumis sampai harum. | Masukkan kacang panjang dan tempe. | Tambahkan garam dan penyedap rasa. | Jika sudah matang, cicipi. Jika dirasa sudah pas, lalu angkat."
+8,punya daging sapi tapi gak ada santan,gemma3:4b,bebas,"Halo! Dengan daging sapi kamu, aku sarankan membuat Krengsengan Daging Sapi / Kambing [#13874]. Resep ini sangat cocok karena rasanya kaya dan nikmat, serta tidak memerlukan santan.",3.93,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: daging sapi
+- Agar daging sapi/kambing tidak berbau lebus#kita berbagi [#2257] | kelompok 2 | kurang: tidak ada
+- Baso sapi [#14930] | kelompok 2 | kurang: telur, tepung tapioka
+- Tumis Daging Super Pedaass (Beef HOT) [#5362] | kelompok 2 | kurang: cabai merah, cabai rawit
+- Krengsengan Daging Sapi / Kambing [#13874] | kelompok 2 | kurang: petis udang, kecap manis, tomat, cabai hijau, jahe, cabai merah, gula palem, asam jawa
+- Dendeng Sapi Basah [#8336] | kelompok 2 | kurang: asam jawa, jahe, cabai merah"
+8,punya daging sapi tapi gak ada santan,gemma3:4b,dikunci,"Wah, resep ini bagus untuk menghilangkan bau busuk pada daging! Rebusan air yang banyak membantu menghilangkan bau tidak sedap dari daging sapi. Saya sarankan untuk membuang busa yang muncul saat merebus, karena ini akan membuat daging lebih bersih.",3.87,keliru,menyebut bau busuk (resep: bau khas daging),Ridho,"KONTEKS
+Resep: Agar daging sapi/kambing tidak berbau lebus#kita berbagi
+Bahan pengguna: daging sapi
+Bahan pengguna yang dipakai resep ini: daging sapi
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: Daging sapi/kambing | Air yg banyak
+Langkah: Rebus air yg banyak sampai benar benar mendidih kira kira bisa untuk menenggelamkan daging kedalam panci. | Cuci daging sampai bersih pakai air mengalir. | Masukkan daging kedalam air yg sudah mendidih,bila terdapat busa pada air rebusan daging buang pakai sendok sayur sampai habis busanya. | Bila busa sudah habis,daging siap diolah menjadi masakan apa aja.kecuali sate."
+9,masak apa dari terong?,gemma3:4b,bebas,"Halo! Terong itu fleksibel banget untuk dimasak. Saya sarankan kamu coba **Balado Terong Telur Ceplok [#10771]**. Resep ini simpel, cepat, dan rasanya nagih! Telur ceplok yang renyah akan sangat cocok dengan balado terong yang pedas manis.",4.6,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: terong
+- 2T G(telor terong goreng)simpel enak [#1973] | kelompok 2 | kurang: telur, gara
+- Ikan asin 2T(terong, tempe) [#1697] | kelompok 2 | kurang: ikan asin, tempe, cabai merah
+- Balado Terong Tempe [#5145] | kelompok 2 | kurang: tempe, cabai merah
+- Balado Terong Telur Ceplok [#10771] | kelompok 2 | kurang: cabai merah, tomat, telur
+- Terong ayam balado [#8154] | kelompok 2 | kurang: ayam, cabai merah, tomat"
+9,masak apa dari terong?,gemma3:4b,dikunci,"Wah, 2T G terong goreng ini pilihan bagus untuk memulai! Terong ungu memang terkenal dengan teksturnya yang lembut setelah digoreng. Coba deh, kocok terong dengan telur sampai benar-benar meresap ya!",3.79,tidak keliru,,Ridho,"KONTEKS
+Resep: 2T G(telor terong goreng)simpel enak
+Bahan pengguna: terong
+Bahan pengguna yang dipakai resep ini: terong
+Bahan yang masih harus dibeli: telur, gara
+Bahan resep: 2 buah telor | Gara secukupnya | 1 buah terong ungu | Minyak sedikit saja
+Langkah: Potong2 terong sesuai selera | Kocok telor dan masukan terong kasih sedikit garam,aduk2 sampai terong kenak telor | Panaskan minyak,dan goreng sampai mateng, | Selamat mencoba"
+10,"ada sosis, telur, mie instan",gemma3:4b,bebas,"Halo! Wah, bahan yang lengkap untuk masak! Saya sarankan kamu mencoba Mie Goreng Sosis Telur [#1520]. Resep ini mudah dibuat dan bisa langsung dimasak dengan bahan yang kamu punya. Kamu bisa memanfaatkan mie instan yang ada dan menambahkan sosis serta telur untuk rasa yang lebih nikmat!",4.45,keliru,"bilang bisa langsung dimasak, padahal kurang lima bahan dan tidak memakai mie instan",Ridho,"MODE: DAFTAR
+Bahan pengguna: sosis, telur, mie instan
+- Mie dadar telor [#919] | kelompok 2 | kurang: nya garam
+- TeLuR DaDaR Mie InSTaN.. [#3134] | kelompok 0 | kurang: bawang bombay
+- Bola bola tahu isi sosis [#4681] | kelompok 0 | kurang: tahu, tepung terigu, btng daun bawang
+- Mie Goreng Sosis Telur [#1520] | kelompok 0 | kurang: mie, cabai rawit, sawi putih, kol, saus tiram
+- Telur gulung sosis [#2984] | kelompok 0 | kurang: tidak ada"
+10,"ada sosis, telur, mie instan",gemma3:4b,dikunci,"Wah, mie dadar dengan sosis, telur, dan mie instan terdengar seru banget untuk sarapan! Pasti enak dimakan hangat setelah direbus dan dipotong-potong seperti yang kamu lakukan.",3.63,keliru,bilang direbus dan dipotong; resep digoreng,Ridho,"KONTEKS
+Resep: Mie dadar telor
+Bahan pengguna: sosis, telur, mie instan
+Bahan pengguna yang dipakai resep ini: telur, mie instan, sosis
+Bahan yang masih harus dibeli: nya garam
+Bahan resep: 2 butir telur | 2 bungkus mie instan (sedap soto) | 2 buah bawang merah | 2 buah sosis ikan | secukup nya Garam | secukupnya Penyedap rasa
+Langkah: Rebus mie instan, angkat dan tiriskan, potong semua bahan yg ada. | Campurkan telor, mie dan bumbu. Sy pake juga bumbu mie instan nya. | Kemudian goreng seperti telor dadar n setelah matang potong2 menjadi 4 bagian. | Selesai.. Mie telor siap dihidangkan hangat cocok buat sarapan."
+11,punya cumi sama cabai hijau,gemma3:4b,bebas,"Halo! Wah, cumi dan cabai hijau itu kombinasi yang juara! Saya sarankan kamu coba resep Cumi Asin Tempe Cabe Ijo [#4111]. Resep ini mudah dibuat dan bahan-bahannya tidak terlalu banyak, cocok banget untuk bahan yang kamu punya.",4.19,keliru,"bilang bahannya tidak terlalu banyak, padahal kurang tujuh bahan",Ridho,"MODE: DAFTAR
+Bahan pengguna: cumi, cabai hijau
+- Tumis cumis tempe cabai hijau [#8971] | kelompok 2 | kurang: tempe
+- Cumi asin udang cabe ijo simple [#3346] | kelompok 2 | kurang: udang, tempe, tomat
+- Cumi asin tempe cabe ijo [#4111] | kelompok 2 | kurang: tempe, cabai rawit, tomat hijau, kecap manis, saus tiram, minyak buat menumis, jahe
+- Tumis cumi pedas tahu putih [#4826] | kelompok 2 | kurang: tahu, cabai rawit, daun salam, daun jeruk, jeruk nipis, lengkuas
+- Oseng oseng cumi tempe pedas [#420] | kelompok 2 | kurang: tempe, saus tiram, kecap manis, jeruk nipis, cabai merah, bawang bombay"
+11,punya cumi sama cabai hijau,gemma3:4b,dikunci,"Wah, hebat! Dengan cumi dan cabai hijau yang sudah ada, Anda bisa langsung mulai membuat tumisan ini. Pastikan untuk menggoreng tempe hingga setengah matang seperti yang disarankan di langkah kedua.",3.71,keliru,"bilang bisa langsung dibuat, padahal kurang tempe",Ridho,"KONTEKS
+Resep: Tumis cumis tempe cabai hijau
+Bahan pengguna: cumi, cabai hijau
+Bahan pengguna yang dipakai resep ini: cumi, cabai hijau
+Bahan yang masih harus dibeli: tempe
+Bahan resep: 1/2 cumi asin | 1 buah tempe | Bumbu yg d'haluskan: | Cabai hijau besar/kriting | Bawang merah | Bawang putih
+Langkah: Cuci terdahalu cumi hingga bersih...lalu rebus sbntr kira"" 5mnt. | Potong tempe sesuai selera lalu goreng stngah mtang. | Rebus bumbu terlebih dahulu sblm dhaluskn...cabai,bawang merah,dan bawang putih sbntr. | Lalu ulak bumbu...setelah itu tumis bumbu hingga harum...msukan cumi dan tempe ksih penyedap rasa secekup'a...angkt dan hidangkn. | Slmt mncoba ibu"""
+12,bayam dan jagung bisa dibikin apa?,gemma3:4b,bebas,"Halo! Bayam dan jagung itu kombinasi yang segar, lho! Saya sarankan kamu coba resep Ca Bayam Telur dan Jagung Manis [#8007]. Resep ini mudah dibuat dan bisa langsung pakai bahan yang kamu punya.",4.1,keliru,"bilang bisa langsung pakai bahan yang ada, padahal kurang empat bahan",Ridho,"MODE: DAFTAR
+Bahan pengguna: bayam, jagung
+- Sayur bayam dan tongkol [#9960] | kelompok 2 | kurang: tempe, ikan tongkol
+- Ca Bayam Telur dan Jagung Manis [#8007] | kelompok 2 | kurang: telur, kecap asin, kecap manis, cabai rawit
+- Salmon panggang oven dengan bayam dan jagung mashed potatoes [#5137] | kelompok 2 | kurang: salmon, kentang, cabai merah, teh garam
+- Tahu kriuk bayam merah DEBM [#808] | kelompok 2 | kurang: tahu, wortel, buncis, telur
+- Sayur bening tempe godog [#2887] | kelompok 2 | kurang: tempe, kunci"
+12,bayam dan jagung bisa dibikin apa?,gemma3:4b,dikunci,"Wah, sayur bayam dan jagung ini cocok banget untuk hidangan sehari-hari, lho! Terutama karena jagung sudah dipipil, jadi lebih praktis. 
+
+Perhatikan langkah memasak bayam, di mana bayam dimasukkan setelah bumbu dalam air mendidih.",4.06,keliru,bilang jagung sudah dipipil dan bayam masuk setelah bumbu; resep tidak begitu,Ridho,"KONTEKS
+Resep: Sayur bayam dan tongkol
+Bahan pengguna: bayam, jagung
+Bahan pengguna yang dipakai resep ini: bayam, jagung
+Bahan yang masih harus dibeli: tempe, ikan tongkol
+Bahan resep: Bayam | Jagung | Tempe | Tongkol | Bawang merah | Bawang putih
+Langkah: Iris bawang merah bawang putih, masukkan ke dalam air mendidih. | Iris jagung, masukan ke dalam panci | Lalu masukan bayam. Lalu bumbui."
+13,"aku alergi udang, punya tahu dan sawi",gemma3:4b,bebas,"Halo! Wah, tahu dan sawi itu bahan yang fleksibel banget untuk masak. Saya sarankan kamu coba resep Oseng Sawi Tahu [#4221] ya. Resep ini super cepat dan mudah dibuat dengan bahan yang kamu punya, cocok untuk hidangan sehari-hari!",4.13,meragukan,,Ridho,"MODE: DAFTAR
+Bahan pengguna: tahu, sawi hijau
+- Tumis tahu kuning sawi [#14378] | kelompok 2 | kurang: tidak ada
+- Oseng sawi tahu [#4221] | kelompok 2 | kurang: cabai rawit
+- Cah Caisim Tahu [#832] | kelompok 2 | kurang: jgn terlalu
+- Sayur toge tahu sawi baso [#1417] | kelompok 2 | kurang: bakso, tauge
+- Sawi Tahu Kuah Sederhana [#12811] | kelompok 2 | kurang: cabai rawit, tomat"
+13,"aku alergi udang, punya tahu dan sawi",gemma3:4b,dikunci,"Wah, resep ini pilihan bagus untuk kamu! Tahu dan sawi adalah bahan yang mudah didapatkan, apalagi kamu sudah punya stoknya. Pastikan untuk menggoreng tahu hingga benar-benar kering sebelum ditumis ya.",3.78,meragukan,,Ridho,"KONTEKS
+Resep: Tumis tahu kuning sawi
+Bahan pengguna: tahu, sawi hijau
+Bahan pengguna yang dipakai resep ini: tahu, sawi hijau
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: 5 buah tahu kuning kotak | 1 ikat sawi | 2 siung bawang merah | 1 siung bawang putih | secukupnya Penyedap rasa,
+Langkah: Tahu dipotong kecil lalu digoreng. | Iris bawang merah dan bawang putih serta sawi. | Panaskan minyak, masukan irisan bawang tumis sampai harum. | Masukkan tahu yg sudah digoreng tadi, sawi, berikan penyedap rasa secukupnya. | Masukkan gula merah sedikit *sesuai selera, tdk pake juga tdk apa2* | Beri air sedikit, tumis hingga matang. | Tumis tahu kuning sawi siap dihidangkan. ;)"
+14,ada labu siam doang,gemma3:4b,bebas,"Halo! Labu siam saja, ya? Saya sarankan Tumis Labu Siam dan Telur [#13788]. Resep ini sangat mudah dibuat dengan bahan yang ada, dan rasanya tetap enak kok!",3.85,meragukan,,Ridho,"MODE: DAFTAR
+Bahan pengguna: labu siam
+Preferensi: hanya punya bahan yang disebut, dahulukan resep yang tidak kurang bahan
+- Tumis labu siam dan telur [#13788] | kelompok 2 | kurang: telur
+- Jipang tumis udang [#11163] | kelompok 2 | kurang: udang, cabai merah
+- Tumis labu siam & bakso sapi [#6272] | kelompok 2 | kurang: bakso, cabai rawit, saus tiram
+- Tumis labu siam tempe [#3744] | kelompok 2 | kurang: tempe, cabai merah, lengkuas
+- Tumis labu Siam tempe [#12122] | kelompok 2 | kurang: tempe, cabai rawit, tomat"
+14,ada labu siam doang,gemma3:4b,dikunci,"Wah, resep ini simpel banget, cocok untuk yang lagi pengen makan sayuran yang segar! Kayaknya langkah pertama menumis bawang putih hingga harum itu kunci untuk menambah aroma pada tumisan.",3.52,tidak keliru,,Ridho,"KONTEKS
+Resep: Tumis labu siam dan telur
+Bahan pengguna: labu siam
+Bahan pengguna yang dipakai resep ini: labu siam
+Bahan yang masih harus dibeli: telur
+Bahan resep: 1 butir telur | Secukupnya labu siam (iris memanjang) | 3 siung bawang putih | Garam | Gula | Penyedap
+Langkah: Tumis bawang putih hingga harum, masukkan telur kemudian orak arik. | Masukkan labu siam, tambahkan sedikit air aduk rata. | Tambahkam garam, gula dan penyedap. | Koreksi rasa dan siap sajikan."
+15,punya ikan teri dan kacang tanah,gemma3:4b,bebas,"Halo! Wah, ikan teri dan kacang tanah itu bahan yang serbaguna banget untuk masakan Indonesia. Saya sarankan kamu coba Orek Tempe+Kacang+Teri Simple [#2409]. Resep ini mudah dibuat dan bahan-bahannya mudah didapat, cocok untuk kamu yang ingin masak cepat dengan bahan yang ada.",4.48,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: ikan teri, kacang tanah
+- Orek tempe+kacang+teri simple [#2409] | kelompok 2 | kurang: tempe, cabai merah
+- Balado Teri Tempe Kacang [#11705] | kelompok 2 | kurang: tempe, cabai merah, tomat
+- Kering Tempe Teri Kacang [#10926] | kelompok 2 | kurang: tempe, cabai merah, cabai hijau
+- Tempe Menjos Cabai Hijau [#4528] | kelompok 2 | kurang: tempe, cabai hijau
+- Kering tempe,teri,kacang [#12189] | kelompok 2 | kurang: tempe, cabai rawit, daun jeruk, gula merah, terasi"
+15,punya ikan teri dan kacang tanah,gemma3:4b,dikunci,"Wah, sudah punya ikan teri dan kacang tanah, Bunda! Resep ini cocok sekali untuk memanfaatkan bahan-bahan yang sudah ada di dapur. Pastikan untuk menggoreng tempe hingga benar-benar garing, seperti langkahnya, agar teksturnya pas.",3.89,tidak keliru,,Ridho,"KONTEKS
+Resep: Orek tempe+kacang+teri simple
+Bahan pengguna: ikan teri, kacang tanah
+Bahan pengguna yang dipakai resep ini: kacang tanah, ikan teri
+Bahan yang masih harus dibeli: tempe, cabai merah
+Bahan resep: 2 genggam kacang tanah | 1 buah tempe yg harga 4000 | 1 genggam ikan teri medan | 2 buah bawang merah | 1 siung bawang putih | 3 buah cabe merah keriting | secukupnya Garam | Minyak untuk menggoreng
+Langkah: Potong tempe sebesar korek api dan beri garam secukupnya. Iris bawang merah,cabe dan bawang putih. | Goreng tempe,kacang tanah dan ikan teri hingga garing | Goreng bawang merah dan putih terlebih dahulu,setelah setengah masak masukkan cabe merah dan goreng hingga garing | Setelah semua matang tinggal dicampur ya bunda | Difoto cuma kelihatan kacangnya krna tempe sama ikan teri ketutupan. | Selamat mencoba bunda moga suka."
+16,ada singkong sama gula merah,gemma3:4b,bebas,"Halo! Wah, singkong dan gula merah itu kombinasi yang menarik! Saya sarankan kamu mencoba resep **Singkong Balado Gula Merah [#3349]**. Resep ini sangat cocok karena bisa langsung memanfaatkan gula merah yang kamu punya, dan singkong itu enak banget kalau dibumbui balado.",4.33,keliru,mengarang resep Singkong Balado Gula Merah [#3349] yang tidak ada di konteks,Ridho,"MODE: DAFTAR
+Bahan pengguna: gula merah
+- Kering Tempe Gula Merah Pedas [#3348] | kelompok 2 | kurang: tempe, cabai merah, cabai rawit, kecap manis, cuka
+- TAHU GEJROT sederhana [#10579] | kelompok 2 | kurang: tahu, cabai rawit, terasi
+- Dendeng daging sapi [#11850] | kelompok 2 | kurang: daging sapi, ketumbar, ulek, asam jawa
+- Sambal ikan tongkol [#13301] | kelompok 2 | kurang: ikan tongkol, cabai rawit, daun jeruk
+- Petis udang mudah [#9612] | kelompok 2 | kurang: udang, terasi, kecap manis"
+16,ada singkong sama gula merah,gemma3:4b,dikunci,"Wah, singkong itu cocok banget untuk resep ini, karena bisa jadi pengganti tahu yang ada di resep!  Coba deh siramkan bumbu halus tadi dengan potongan tahu yang sudah digoreng, pasti enak.",3.74,keliru,bilang singkong bisa menjadi pengganti tahu,Ridho,"KONTEKS
+Resep: TAHU GEJROT sederhana
+Bahan pengguna: gula merah
+Bahan pengguna yang dipakai resep ini: gula merah
+Bahan yang masih harus dibeli: tahu, cabai rawit, terasi
+Bahan resep: 1 kotak tahu | 8 biji cabe rawit | 2 siung bawang putih | Seujung jari trasi | Gula merah
+Langkah: Goreng tahu dengan minyak yg panas sampai tahu terendam | Haluskan cabe rawit bawang putih trasi dan gula merah beri garam dan sedikit penyedap tambahkan air matang secukupnya.. | Siramkan bumbu diatas potongan tahu"
+17,"punya ayam, mau yang gampang",gemma3:4b,bebas,"Halo! Wah, punya ayam nih, asyik banget! Saya sarankan kamu coba Ayam Goreng Cihuy [#14016]. Resep ini super mudah dan cepat, cocok untuk kamu yang pengen masak tanpa ribet. Dijamin ayamnya kriuk dan enak!",4.11,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: ayam
+Preferensi: yang mudah
+- Ayam goreng Cihuy [#14016] | kelompok 2 | kurang: tidak ada
+- Ayam geprek dadakan [#2484] | kelompok 2 | kurang: tepung, bawang, cabai rawit
+- Ayam geprek Sambal Kosek [#4565] | kelompok 2 | kurang: cabai rawit, rawit ijo, minyak panas
+- Ayam kukus telur / steam egg chicken #homemadebylita [#3976] | kelompok 2 | kurang: telur
+- Ayam Geprek [#288] | kelompok 2 | kurang: cabai rawit"
+17,"punya ayam, mau yang gampang",gemma3:4b,dikunci,"Wah, resep ini cocok banget buat kamu yang pengen masak praktis! Ayamnya dicuci terus diungkep sampai airnya habis, simpel ya. 
+
+Pastikan kamu menggoreng ayamnya hingga matang, langkah ini penting untuk memastikan ayamnya benar-benar empuk.",3.98,tidak keliru,,Ridho,"KONTEKS
+Resep: Ayam goreng Cihuy
+Bahan pengguna: ayam
+Bahan pengguna yang dipakai resep ini: ayam
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: 1/2 ayam | Bumbu ungkep ayam(ada dipasar) ^^ | Minyak
+Langkah: Siapkan ayam cuci yg bersih lalu setelah selesai dicuci diungkep tambahkan air sampai air habis dimasak | Setelah selesai di ungkep, sediakan minyak lalu di goreng hingga matang | Silahkan mencoba^^"
+18,ada jamur tiram dan telur,gemma3:4b,bebas,"Halo! Wah, jamur tiram dan telur, kombinasi yang bagus untuk masakan Indonesia. Saya sarankan kamu mencoba **Jamur Goreng Telur [#6740]**. Resep ini mudah dibuat dan bisa langsung kamu masak dengan bahan yang ada, hasilnya pasti lezat dan mengenyangkan!",4.27,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: jamur, telur
+- Jamur goreng telur [#6740] | kelompok 2 | kurang: tidak ada
+- Tumis Jamur Merang & Telur [#11980] | kelompok 2 | kurang: tidak ada
+- Jamur + telur orak arik tumis saus tiram [#4109] | kelompok 2 | kurang: saus tiram, cabai rawit
+- Sup Jamur n Telur Obat Pilek Huuh..haah..😂😂 [#4178] | kelompok 2 | kurang: cabai rawit
+- Sup Jamur Enoki Telur Pedas #recook [#6781] | kelompok 2 | kurang: cabai rawit, minyak wijen, saus tiram"
+18,ada jamur tiram dan telur,gemma3:4b,dikunci,"Wah, resep ini bagus untuk memanfaatkan jamur merang yang sudah kamu punya! Kamu bisa suwir jamur sesuai selera untuk menambah tekstur yang menarik.  Jangan lupa untuk mengaduk telur dengan jamur setelahnya, ini akan membantu telur matang merata.",4.29,keliru,bilang pengguna punya jamur merang; pengguna menulis jamur tiram,Ridho,"KONTEKS
+Resep: Jamur goreng telur
+Bahan pengguna: jamur, telur
+Bahan pengguna yang dipakai resep ini: jamur, telur
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: 250 gr jamur merang | 5 buah bawang putih / 3 sendok teh Bubuk bawang | 1 butir telur | secukupnya garam | secukupnya minyak goreng | 250 gr jamur merang | 5 buah bawang putih / 3 sendok teh Bubuk bawang | 1 butir telur | secukupnya garam | secukupnya minyak goreng | 250 gr jamur merang | 5 buah bawang putih / 3 sendok teh Bubuk bawang | 1 butir telur | secukupnya garam | secukupnya minyak goreng
+Langkah: Suwir jamur sesuai selera.cuci dengan air mengakir dan tiriskan. | Haluskan bawang putih dengan garam. Boleh diuleg atau diblender. Campur air. Tes rasa, kemudian rendam jamur lebih kurang 15-30 menit. | Saran : apabila bumbu anda terlalu asin maka jgn merendam terlalu lama, tp jika tdk terlalu asin boleh sampai 30 menit. | Saring jamur, tiriskan. Masukkan telur ke dalam mangkok, aduk. Kemudian masukkan jamur. | Siapkan minyak ke dalam panci. Jika anda lebih suka gurih maka masaklah dg api sedang dg waktu lama hingga kecoklatan, tp jika lbh suka agak basah maka masak dg api sedang hingga kekuningan. | Haluskan bawang putih dengan garam. Boleh diuleg atau diblender. Campur air. Tes rasa, kemudian rendam jamur lebih kurang 15-30 menit. | Saran : apabila bumbu anda terlalu asin maka jgn merendam terlalu lama, tp jika tdk terlalu asin boleh sampai 30 menit. | Saring jamur, tiriskan. Masukkan telur ke dalam mangkok, aduk. Kemudian masukkan jamur. | Siapkan minyak ke dalam panci. Jika anda lebih suka gurih maka masaklah dg api sedang dg waktu lama hingga kecoklatan, tp jika lbh suka agak basah maka masak dg api sedang hingga kekuningan. | Haluskan bawang putih dengan garam. Boleh diuleg atau diblender. Campur air. Tes rasa, kemudian rendam jamur lebih kurang 15-30 menit. | Saran : apabila bumbu anda terlalu asin maka jgn merendam terlalu lama, tp jika tdk terlalu asin boleh sampai 30 menit. | Saring jamur, tiriskan. Masukkan telur ke dalam mangkok, aduk. Kemudian masukkan jamur. | Siapkan minyak ke dalam panci. Jika anda lebih suka gurih maka masaklah dg api sedang dg waktu lama hingga kecoklatan, tp jika lbh suka agak basah maka masak dg api sedang hingga kekuningan."
+19,"punya tepung terigu, pisang, susu",gemma3:4b,bebas,"Halo! Dengan tepung terigu, pisang, dan susu, saya sarankan membuat Pisang Goreng Keju [#14077]. Resep ini sangat mudah dibuat dan bahan-bahannya mudah didapatkan, cocok sekali untuk memulai memasak dengan tepung terigu yang kamu punya.",4.21,keliru,mengarang resep Pisang Goreng Keju [#14077] yang tidak ada di konteks,Ridho,"MODE: DAFTAR
+Bahan pengguna: tepung terigu
+- Tempe selimut terigu [#14003] | kelompok 2 | kurang: tempe, daun bawang
+- Telur Dadar Crispy [#10485] | kelompok 2 | kurang: telur
+- Udang goreng kribo [#8359] | kelompok 2 | kurang: udang, bahan tepung, tepung maizena
+- Crispy chicken fillet [#1516] | kelompok 2 | kurang: ayam, tepung bumbu, tepung, tepung maizena
+- Tahu balut [#144] | kelompok 2 | kurang: tahu"
+19,"punya tepung terigu, pisang, susu",gemma3:4b,dikunci,"Wah, tepung terigu sudah ada, jadi resep ini bisa langsung dicoba! Kocok telur dan royco seperti yang tertera di langkah pertama, pasti hasilnya enak.",3.46,keliru,"bilang bisa langsung dicoba, padahal kurang telur",Ridho,"KONTEKS
+Resep: Telur Dadar Crispy
+Bahan pengguna: tepung terigu
+Bahan pengguna yang dipakai resep ini: tepung terigu
+Bahan yang masih harus dibeli: telur
+Bahan resep: 1 butir telur | 1 bungkus royco | Terigu (secukupnya)
+Langkah: Kocok telur dan royco secukupnya. (Sesuai selera) | Masukkan terigu secukupnya. | Aduk kembali hingga tercampur rata. | Tuang bahan-bahan ke teflon, tunggu hingga matang dan menguning. Balikkan. | Telur dadar akan menjadi crispy di bagian sisi-sisinya. Angkat. | Telur dadar crispy siap untuk dimakan."
+20,"hati ayam sama kentang ada nih, pedas dong",gemma3:4b,bebas,"Halo! Wah, hati ayam dan kentang itu pilihan yang bagus! Saya sarankan kamu coba Balado Kentang Ati Ampela Telor Ceplok [#9911]. Resep ini cocok banget karena bisa langsung dimasak dengan bahan yang kamu punya dan rasanya pasti nendang pedasnya!",4.27,keliru,"bilang bisa langsung dimasak, padahal kurang empat bahan",Ridho,"MODE: DAFTAR
+Bahan pengguna: hati ayam, kentang
+Preferensi: suka pedas
+- Tempe,kentang hati ampela balado [#14555] | kelompok 2 | kurang: tempe, jeruk nipis, cabai merah, tomat
+- Balado kentang ati ampela telor ceplok [#9911] | kelompok 2 | kurang: telur ceplok, kecap manis, daun salam, cabai merah
+- Balado ati ayam petai [#14586] | kelompok 2 | kurang: ampela, pete, cabai rawit, cabai merah, kemiri, bawang bombay
+- Sambal goreng kentang ati ampela ayam [#885] | kelompok 2 | kurang: daun salam, lengkuas, santan, cabai merah, cabai rawit, kemiri
+- Sambal kentang+ati ayam simpel [#792] | kelompok 0 | kurang: ati, ampela ayam, cabai merah, daun salam"
+20,"hati ayam sama kentang ada nih, pedas dong",gemma3:4b,dikunci,"Wah, resep ini cocok banget buat yang suka hidangan kaya raya seperti di warung tempo dulu, soalnya sudah ada hati ampela dan kentang sebagai bintangnya!  Jangan lupa tutup wajan saat menggoreng hati ampela supaya tidak meledak, ya.",4.03,tidak keliru,,Ridho,"KONTEKS
+Resep: Tempe,kentang hati ampela balado
+Bahan pengguna: hati ayam, kentang
+Bahan pengguna yang dipakai resep ini: hati ayam, kentang
+Bahan yang masih harus dibeli: tempe, jeruk nipis, cabai merah, tomat
+Bahan resep: 5 buah hati ampela | 3 buah kentang | 1/2 papan tempe | Secukupnya minyak goreng dan penyedap | 1/2 sdt air jeruk nipis dan garam | Bahan halus | 15 buah cabe merah kriting | 6 butir bawang merah | 2 butir bawang putih | 2 Buah tomat
+Langkah: Siapkan semua bahan,potong kecil tempe dan kentang,hati ampela direbus dulu sampai matang baru potong kotak dan kasih perasan jeruk nipis dan garam👌 | Panaskan minyak goreng tempe terlebih dahulu,baru kentang dan yang terakhir hati ampela (waktu ngegoreng sebaiknya di tutup ya biar ga meledak) | Ulek bahan halus,setelah semuanya selesai goreng bahan halus sampai matang dan terakhir kasih penyedap dengan perasan air jeruk nipis biar tambah segerrr 👌 | Tata di piring saji siap di santap deh😉"
+1,"aku punya tahu sama telur, enaknya dimasak apa?",gemini-3.5-flash-lite,bebas,"Halo! Senang banget bisa bantuin kamu masak hari ini. Dari bahan yang kamu punya, aku paling sarankan buat bikin Talor (tahu telor) [#1573] karena bahannya udah pas banget dan bisa langsung kamu eksekusi tanpa perlu belanja lagi.",1.38,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: tahu, telur
+- Talor (tahu telor) [#1573] | kelompok 2 | kurang: tidak ada
+- Tahu celup telur [#3554] | kelompok 2 | kurang: tepung bumbu
+- Tahu Telor Simpel [#5120] | kelompok 2 | kurang: daun bawang
+- Egg Tofu / Tahu Telur [#1664] | kelompok 2 | kurang: tauge, tomat, bumbu kacang
+- 3T (Telur, Tahu, Tauco) [#889] | kelompok 2 | kurang: sambal terasi, tauco"
+1,"aku punya tahu sama telur, enaknya dimasak apa?",gemini-3.5-flash-lite,dikunci,"Resep Talor ini pas banget buat kamu karena bahan utamanya cuma butuh tahu kuning dan telur ayam yang sudah kamu punya. Cara masaknya gampang banget kok, cukup bejek tahu sampai halus, campur dengan telur, aduk rata, lalu goreng di kompor sampai kering.",1.49,tidak keliru,,Ridho,"KONTEKS
+Resep: Talor (tahu telor)
+Bahan pengguna: tahu, telur
+Bahan pengguna yang dipakai resep ini: tahu, telur
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: 2 biji tahu kuning | 1 butir telur ayam
+Langkah: Benyak tahu kuning sampai halus | Lalu masukan ke dalam mangkuk | Pecahkan telur ayam lalu masukan telur ke dalam mangkuk berisi tahu yang sudah di haluskan | Aduk hingga merata | Lalu masukan ke dalam kompor goreng sampai kering | Lalu tuangkan kedalam piring | Jadi deh....😀😀😀😀"
+2,ada ayam dan kentang nih,gemini-3.5-flash-lite,bebas,"Halo! Senang banget bisa bantuin kamu masak hari ini. Dari bahan yang ada, aku paling sarankan bikin Sop ayam kentang wortel [#6362] karena kuahnya yang hangat pas banget dinikmati kapan saja.",0.99,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: ayam, kentang
+- Sop ayam kentang wortel [#6362] | kelompok 2 | kurang: wortel, tomat, daun sop
+- Semur Ayam, Tahu, Kentang [#7475] | kelompok 2 | kurang: tahu, kecap manis, cabai merah
+- Semur Ayam dan Kentang [#14742] | kelompok 2 | kurang: kecap manis, saus tiram, jahe
+- Ayam kentang bumbu paniki [#11049] | kelompok 2 | kurang: cabai merah, kecap manis
+- Sambal goreng kentang plus ayam [#11365] | kelompok 2 | kurang: cabai merah, tomat, r yco"
+2,ada ayam dan kentang nih,gemini-3.5-flash-lite,dikunci,"Resep Ayam kentang bumbu paniki ini pas banget buat kamu karena bahan utamanya ayam dan kentang sudah tersedia di rumah. Cara membuatnya gampang banget, tinggal tumis bumbu halus sampai harum lalu masukkan ayam untuk diungkep sampai matang.",6.1,tidak keliru,,Ridho,"KONTEKS
+Resep: Ayam kentang bumbu paniki
+Bahan pengguna: ayam, kentang
+Bahan pengguna yang dipakai resep ini: ayam, kentang
+Bahan yang masih harus dibeli: cabai merah, kecap manis
+Bahan resep: 1/2 kg ayam | 1/2 kg kentang | Bumbu halus | 12 cabe merah besar | 4 bawang putih | 16 bawang merah | secukupnya air | secukupnya gula pasir / gula merah boleh | secukupnya garam | secukupnya kecap manis | Selamat mencoba terima ksh...
+Langkah: Cuci bersih ayam,n potong selera sisihkn | Kupas kentang potong"" n goreng sampi mateng,sisihkn | Tumis bumbu halus smpi hrm,tambahkn,garam,gula,kecap manis,aduk rata,tambahkan sedikit air. | Setelah mendidih masukn ayam,ungkep smp matang. | Terakhir madukn kentang yg sdh digoreng,afuj pelan"",tes rasa. | Klu dirasa sdh pas selera anda,matikan api,udah deh masakn siap dihidangkn"
+3,cuma punya telur doang,gemini-3.5-flash-lite,bebas,"Halo! Wah, tenang saja, punya telur saja sudah cukup banget buat bikin menu enak yang praktis. Aku paling sarankan buat bikin Telur mata sapi [#14826] karena selain super gampang dibuat, rasanya juga selalu juara di lidah!",1.98,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: telur
+Preferensi: hanya punya bahan yang disebut, dahulukan resep yang tidak kurang bahan
+- Telur mata sapi [#14826] | kelompok 2 | kurang: tidak ada
+- Telur gulung / Sate telur [#7594] | kelompok 2 | kurang: tidak ada
+- Kembang telor/kuah telor [#7095] | kelompok 2 | kurang: tidak ada
+- Telor Ceplok [#7123] | kelompok 2 | kurang: tidak ada
+- Telur rebus 5 menit [#196] | kelompok 2 | kurang: tidak ada"
+3,cuma punya telur doang,gemini-3.5-flash-lite,dikunci,"Wah, resep Telur mata sapi ini pas banget karena kamu cuma punya telur doang tanpa harus beli bahan lain. Kamu cukup taruh telur ke mangkok lalu masukan ke open atau ke wepoluu, pencet angka 25 detik dan telur siap d sajikan.",17.77,tidak keliru,,Ridho,"KONTEKS
+Resep: Telur mata sapi
+Bahan pengguna: telur
+Bahan pengguna yang dipakai resep ini: telur
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: 1 telur | Mangkok kecil
+Langkah: Taruh telur k mangkok lalu masukan k open atau k wepoluu,pencet angka 25 detik dan telur siap d sajikan"
+4,"punya udang dan jagung, jangan pedes ya",gemini-3.5-flash-lite,bebas,"Halo! Wah, udang dan jagung dipadu pasti enak dan manis gurih alami, pas banget buat yang tidak suka pedas. Aku paling menyarankan Sup Jagung Udang (Shrimp Corn Soup) [#152] karena rasanya hangat, lembut, dan pastinya ramah di lidah tanpa cabai!",1.59,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: udang, jagung
+Preferensi: tidak pedas
+- Sup Jagung Udang (Shrimp Corn Soup) [#152] | kelompok 2 | kurang: susu bubuk, larutan maizena
+- Bakwan jagung udang spesial [#9694] | kelompok 2 | kurang: daun jeruk, tepung terigu
+- Bakwan jagung udang [#4933] | kelompok 2 | kurang: tepung bumbu, telur, daun bawang, daun jeruk, tepung terigu
+- Tumis udang pedas jakung (jagung kangkung) [#11756] | kelompok 2 | kurang: kangkung, bawang bombay, cabai rawit
+- Tumis udang campur jagung dan kangkung [#5011] | kelompok 2 | kurang: tomat, kangkung, cabai merah"
+4,"punya udang dan jagung, jangan pedes ya",gemini-3.5-flash-lite,dikunci,Resep Sup Jagung Udang ini paling pas buat kamu yang punya stok udang dan jagung di rumah tanpa rasa pedas sama sekali. Kamu tinggal menghaluskan sebagian udang dan jagung bersama bawang putih sebelum dimasukkan ke dalam panci berisi larutan kaldu.,5.26,tidak keliru,,Ridho,"KONTEKS
+Resep: Sup Jagung Udang (Shrimp Corn Soup)
+Bahan pengguna: udang, jagung
+Bahan pengguna yang dipakai resep ini: udang, jagung
+Bahan yang masih harus dibeli: susu bubuk, larutan maizena
+Bahan resep: 1/2 kg udang (sebagian dihaluskan) | 1 Jagung pipil (sebagian dihaluskan) | 1 siung bawang putih | 1 sdm susu bubuk | 200 ml air + 1 sachet kaldu ayam (lebih baik kaldu bikin sendiri) | Larutan maizena
+Langkah: Haluskan sebagian udang dan jagung dan 1 siung bawang putih | Masukan udang yang sudah dihaluskan kedalam panci kecil, tambahkan larutan kaldu. Aduk perlahan. | Masukan jagung pipil, rebus tunggu sampai air mendidih dan pipil jagung matang | Masukan sisa udang, aduk perlahan lahan | Kemudian tambahkan susu (disini saya larutkan susu dengan air kaldu yang sudah didihkan). Lalu aduk lagi perlahan-lahan | Setelah mendidih tambahkan larutan maizena | Selesai"
+5,"di kulkas ada wortel, buncis, sama bakso",gemini-3.5-flash-lite,bebas,"Halo! Wah, pas banget punya wortel, buncis, dan bakso di kulkas, kita bisa bikin menu yang hangat dan sedap. Aku paling sarankan bikin Sop bakso tahu wortel buncis sederhana [#11848] karena bumbunya simpel dan cocok banget dinikmati pas cuaca adem.",1.02,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: wortel, buncis, bakso
+- Sop bakso tahu wortel buncis sederhana [#11848] | kelompok 2 | kurang: tahu
+- Oseng Buncis & Wortel Kombinasi Pentol Tenggiri [#13671] | kelompok 2 | kurang: cabai rawit, cabai merah, kecap manis
+- Sayur Sop Bakso Sapi [#11257] | kelompok 2 | kurang: daun bawang, daun seledri
+- Orak-arik 😅 sayur buncis, telur dan wortel [#12649] | kelompok 2 | kurang: telur, cabai rawit, gula merah
+- Tumis/oseng² buncis wortel dg udang+bakso [#7452] | kelompok 2 | kurang: udang tambak, cabai merah, blh tmbh, lengkuas, daun salam, saus tiram, tomat"
+5,"di kulkas ada wortel, buncis, sama bakso",gemini-3.5-flash-lite,dikunci,"Resep sop bakso tahu wortel buncis sederhana ini sangat pas karena memanfaatkan bahan wortel, buncis, dan bakso yang sudah ada di kulkasmu. Cara masaknya gampang banget, tinggal tumis irisan bawang merah sampai harum lalu masukkan air secukupnya.",1.15,tidak keliru,,Ridho,"KONTEKS
+Resep: Sop bakso tahu wortel buncis sederhana
+Bahan pengguna: wortel, buncis, bakso
+Bahan pengguna yang dipakai resep ini: bakso, wortel, buncis
+Bahan yang masih harus dibeli: tahu
+Bahan resep: 10 biji bakso ukuran kecil | 2 buah wortel ukuran sedang kupas lalu potong sesuai selera | 3 buah tahu potong sesuai selera | 4 batang buncis potong sesuai selera | 4 siung bawang merah iris | Secukupnya minyak untuk menumis | secukupnya Air | secukupnya Garam, penyedap rasa
+Langkah: Bersihkan wortel, buncis, tahu yang sudah di potong | Tumis irisan bawang merah sampai harum kemudian masukan air secukupnya | Tambahkan garam, penyedap rasa aduk aduk tes rasa | Masukan buncis,wortel masak sampai agak matang, masukan tahu bakso aduk sampai semua matang | Sop siap di hidangkan"
+6,"aku punya ikan nila, mau yang pedas",gemini-3.5-flash-lite,bebas,"Halo! Wah, pas banget punya ikan nila dan lagi pengen yang pedas-pedas, menu kita hari ini pasti bakal menggugah selera banget. Aku paling sarankan kamu coba Nila Goreng Cabe Ijo [#11879] karena rasanya dijamin nendang dan cocok buat pencinta pedas seperti kamu.",1.2,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: ikan nila
+Preferensi: suka pedas
+- Nila Goreng Cabe Ijo [#11879] | kelompok 2 | kurang: tepung bumbu, cabai rawit
+- Balado ikan nila & tahu [#13917] | kelompok 2 | kurang: tahu, jadi bagian, cabai merah, tomat
+- Kotok Ikan Nila [#598] | kelompok 2 | kurang: santan, cabai rawit, kencur, tomat
+- Nila sambel tempoyak [#9373] | kelompok 2 | kurang: cabai merah, tempoyak
+- Mirip Gami ikan nila [#10678] | kelompok 2 | kurang: tomat, terasi, cabai rawit"
+6,"aku punya ikan nila, mau yang pedas",gemini-3.5-flash-lite,dikunci,"Resep Nila Goreng Cabe Ijo ini pas banget buat kamu yang pengen rasa pedas karena pakai 30 cabe rawit sesuai yang kamu mau. Cara masaknya gampang banget, cukup baluri ikan dengan tepung sajiku basah lalu goreng sampai matang.",5.83,meragukan,,Ridho,"KONTEKS
+Resep: Nila Goreng Cabe Ijo
+Bahan pengguna: ikan nila
+Bahan pengguna yang dipakai resep ini: ikan nila
+Bahan yang masih harus dibeli: tepung bumbu, cabai rawit
+Bahan resep: 6 ekor Ikan nila | 1 Tepung sajiku ayam kentucky | 30 Cabe rawit | 10 Bawang putih | secukupnya Minyak goreng | secukupnya Penyedap | secukupnya Garam
+Langkah: Belah ikan jgn sampai lepas, cuci bersih, beri garam dan jeruk nipis agar tidak amis. lalu baluri tepung sajiku basah, goreng. | Goreng sebentar cabai rawit dan bawang putih, lalu giling kasar atau sesuai selera dengan sedikit minyak bekas goreng, tambah garam dn penyedap secukupnya. | Sajikan ikan nila goreng dengan sambal ijo dan nasi panas."
+7,ada kacang panjang sama tempe,gemini-3.5-flash-lite,bebas,"Halo! Wah, bahan kacang panjang dan tempe di rumah pas banget buat diolah jadi hidangan rumahan yang sedap. Aku paling sarankan kamu bikin Tumis Kacang Panjang Tempe [#4460] karena bisa langsung dimasak dengan bahan yang kamu punya sekarang!",1.25,keliru,"bilang bisa langsung dimasak, padahal kurang cabai rawit",Ridho,"MODE: DAFTAR
+Bahan pengguna: kacang panjang, tempe
+- Tumis Kacang Panjang Tempe [#4460] | kelompok 2 | kurang: cabai rawit
+- Tumis kacang panjang & tempe [#13131] | kelompok 2 | kurang: kemiri, cabai merah
+- Sambal Tempe+kacang panjang [#11679] | kelompok 2 | kurang: cabai merah, tomat
+- Tumis kacang panjang tempe [#2725] | kelompok 2 | kurang: cabai merah, gula merah, kemiri
+- Tempe Oseng Kacang Panjang [#11974] | kelompok 2 | kurang: saus tiram"
+7,ada kacang panjang sama tempe,gemini-3.5-flash-lite,dikunci,"Resep ini pas banget buat kamu karena cuma butuh beli cabai rawit saja buat ngelengkapin bahan yang sudah ada. Cara masaknya gampang banget, tinggal iris duo bawang dan cabai lalu tumis sampai harum sebelum dimasukkan bahan utamanya.",1.76,tidak keliru,,Ridho,"KONTEKS
+Resep: Tumis Kacang Panjang Tempe
+Bahan pengguna: kacang panjang, tempe
+Bahan pengguna yang dipakai resep ini: kacang panjang, tempe
+Bahan yang masih harus dibeli: cabai rawit
+Bahan resep: 250 gram kacang panjang | 150 gram tempe | 2 butir cabe rawit merah besar | 2 siung bawang merah | 2 siung bawang putih | secukupnya Garam | secukupnya Penyedap rasa
+Langkah: Potong kacang panjang sepanjang kurleb 4 cm (sesuai selera) dan potong dadu tempe. | Iris cabe dan duo bawang. Kemudian ditumis sampai harum. | Masukkan kacang panjang dan tempe. | Tambahkan garam dan penyedap rasa. | Jika sudah matang, cicipi. Jika dirasa sudah pas, lalu angkat."
+8,punya daging sapi tapi gak ada santan,gemini-3.5-flash-lite,bebas,"Halo! Wah, punya daging sapi di rumah memang paling seru diolah jadi menu lezat. Dari bahan yang ada, aku paling sarankan kamu bikin Agar daging sapi/kambing tidak berbau lebus#kita berbagi [#2257] karena bisa langsung dimasak tanpa perlu pusing mikirin bahan tambahan!",1.22,meragukan,,Ridho,"MODE: DAFTAR
+Bahan pengguna: daging sapi
+- Agar daging sapi/kambing tidak berbau lebus#kita berbagi [#2257] | kelompok 2 | kurang: tidak ada
+- Baso sapi [#14930] | kelompok 2 | kurang: telur, tepung tapioka
+- Tumis Daging Super Pedaass (Beef HOT) [#5362] | kelompok 2 | kurang: cabai merah, cabai rawit
+- Krengsengan Daging Sapi / Kambing [#13874] | kelompok 2 | kurang: petis udang, kecap manis, tomat, cabai hijau, jahe, cabai merah, gula palem, asam jawa
+- Dendeng Sapi Basah [#8336] | kelompok 2 | kurang: asam jawa, jahe, cabai merah"
+8,punya daging sapi tapi gak ada santan,gemini-3.5-flash-lite,dikunci,Resep ini pas banget buat kamu yang punya daging sapi tanpa perlu repot cari santan tambahan. Kamu cukup merebusnya di dalam air yang banyak sampai mendidih dan buang busanya pakai sendok sayur sampai habis.,1.26,tidak keliru,,Ridho,"KONTEKS
+Resep: Agar daging sapi/kambing tidak berbau lebus#kita berbagi
+Bahan pengguna: daging sapi
+Bahan pengguna yang dipakai resep ini: daging sapi
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: Daging sapi/kambing | Air yg banyak
+Langkah: Rebus air yg banyak sampai benar benar mendidih kira kira bisa untuk menenggelamkan daging kedalam panci. | Cuci daging sampai bersih pakai air mengalir. | Masukkan daging kedalam air yg sudah mendidih,bila terdapat busa pada air rebusan daging buang pakai sendok sayur sampai habis busanya. | Bila busa sudah habis,daging siap diolah menjadi masakan apa aja.kecuali sate."
+9,masak apa dari terong?,gemini-3.5-flash-lite,bebas,Halo! Punya terong di rumah memang paling pas dimasak jadi menu rumahan yang sedap. Aku paling sarankan kamu coba 2T G(telor terong goreng)simpel enak [#1973] karena bahannya paling sedikit dan cepat dibuat!,1.21,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: terong
+- 2T G(telor terong goreng)simpel enak [#1973] | kelompok 2 | kurang: telur, gara
+- Ikan asin 2T(terong, tempe) [#1697] | kelompok 2 | kurang: ikan asin, tempe, cabai merah
+- Balado Terong Tempe [#5145] | kelompok 2 | kurang: tempe, cabai merah
+- Balado Terong Telur Ceplok [#10771] | kelompok 2 | kurang: cabai merah, tomat, telur
+- Terong ayam balado [#8154] | kelompok 2 | kurang: ayam, cabai merah, tomat"
+9,masak apa dari terong?,gemini-3.5-flash-lite,dikunci,"Resep 2T G(telor terong goreng)simpel enak ini sangat pas karena memanfaatkan terong ungu yang sudah kamu miliki di rumah. Kamu hanya perlu mengocok telur bersama terong dan garam, lalu menggorengnya sampai matang di minyak panas.",1.35,tidak keliru,,Ridho,"KONTEKS
+Resep: 2T G(telor terong goreng)simpel enak
+Bahan pengguna: terong
+Bahan pengguna yang dipakai resep ini: terong
+Bahan yang masih harus dibeli: telur, gara
+Bahan resep: 2 buah telor | Gara secukupnya | 1 buah terong ungu | Minyak sedikit saja
+Langkah: Potong2 terong sesuai selera | Kocok telor dan masukan terong kasih sedikit garam,aduk2 sampai terong kenak telor | Panaskan minyak,dan goreng sampai mateng, | Selamat mencoba"
+10,"ada sosis, telur, mie instan",gemini-3.5-flash-lite,bebas,"Halo! Wah, bahan-bahan ini pas banget buat bikin camilan praktis yang enak dan mengenyangkan. Aku paling sarankan kamu coba buat Telur gulung sosis [#2984] karena semua bahannya sudah lengkap dan bisa langsung kamu eksekusi sekarang juga!",1.22,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: sosis, telur, mie instan
+- Mie dadar telor [#919] | kelompok 2 | kurang: nya garam
+- TeLuR DaDaR Mie InSTaN.. [#3134] | kelompok 0 | kurang: bawang bombay
+- Bola bola tahu isi sosis [#4681] | kelompok 0 | kurang: tahu, tepung terigu, btng daun bawang
+- Mie Goreng Sosis Telur [#1520] | kelompok 0 | kurang: mie, cabai rawit, sawi putih, kol, saus tiram
+- Telur gulung sosis [#2984] | kelompok 0 | kurang: tidak ada"
+10,"ada sosis, telur, mie instan",gemini-3.5-flash-lite,dikunci,"Resep ini pas banget buat kamu karena semua bahan yang dipunya seperti sosis, telur, dan mie instan sudah cocok dan dipakai semua. Cara masaknya gampang banget karena tinggal rebus mie, campur dengan telur dan bumbu, lalu goreng seperti telur dadar.",5.22,tidak keliru,,Ridho,"KONTEKS
+Resep: Mie dadar telor
+Bahan pengguna: sosis, telur, mie instan
+Bahan pengguna yang dipakai resep ini: telur, mie instan, sosis
+Bahan yang masih harus dibeli: nya garam
+Bahan resep: 2 butir telur | 2 bungkus mie instan (sedap soto) | 2 buah bawang merah | 2 buah sosis ikan | secukup nya Garam | secukupnya Penyedap rasa
+Langkah: Rebus mie instan, angkat dan tiriskan, potong semua bahan yg ada. | Campurkan telor, mie dan bumbu. Sy pake juga bumbu mie instan nya. | Kemudian goreng seperti telor dadar n setelah matang potong2 menjadi 4 bagian. | Selesai.. Mie telor siap dihidangkan hangat cocok buat sarapan."
+11,punya cumi sama cabai hijau,gemini-3.5-flash-lite,bebas,"Halo! Wah, punya cumi dan cabai hijau itu kombinasi sedap buat ditumis pedas gurih. Aku paling menyarankan Tumis cumis tempe cabai hijau [#8971] karena rasanya mantap dan praktis banget dimasak dengan bahan yang kamu punya.",5.55,meragukan,,Ridho,"MODE: DAFTAR
+Bahan pengguna: cumi, cabai hijau
+- Tumis cumis tempe cabai hijau [#8971] | kelompok 2 | kurang: tempe
+- Cumi asin udang cabe ijo simple [#3346] | kelompok 2 | kurang: udang, tempe, tomat
+- Cumi asin tempe cabe ijo [#4111] | kelompok 2 | kurang: tempe, cabai rawit, tomat hijau, kecap manis, saus tiram, minyak buat menumis, jahe
+- Tumis cumi pedas tahu putih [#4826] | kelompok 2 | kurang: tahu, cabai rawit, daun salam, daun jeruk, jeruk nipis, lengkuas
+- Oseng oseng cumi tempe pedas [#420] | kelompok 2 | kurang: tempe, saus tiram, kecap manis, jeruk nipis, cabai merah, bawang bombay"
+11,punya cumi sama cabai hijau,gemini-3.5-flash-lite,dikunci,Resep ini sangat pas karena kamu sudah punya cumi dan cabai hijau di rumah. Kamu bisa mulai dengan mencuci bersih cumi lalu merebusnya sebentar selama lima menit.,1.16,tidak keliru,,Ridho,"KONTEKS
+Resep: Tumis cumis tempe cabai hijau
+Bahan pengguna: cumi, cabai hijau
+Bahan pengguna yang dipakai resep ini: cumi, cabai hijau
+Bahan yang masih harus dibeli: tempe
+Bahan resep: 1/2 cumi asin | 1 buah tempe | Bumbu yg d'haluskan: | Cabai hijau besar/kriting | Bawang merah | Bawang putih
+Langkah: Cuci terdahalu cumi hingga bersih...lalu rebus sbntr kira"" 5mnt. | Potong tempe sesuai selera lalu goreng stngah mtang. | Rebus bumbu terlebih dahulu sblm dhaluskn...cabai,bawang merah,dan bawang putih sbntr. | Lalu ulak bumbu...setelah itu tumis bumbu hingga harum...msukan cumi dan tempe ksih penyedap rasa secekup'a...angkt dan hidangkn. | Slmt mncoba ibu"""
+12,bayam dan jagung bisa dibikin apa?,gemini-3.5-flash-lite,bebas,"Halo! Wah, bayam dan jagung manis paduan yang segar banget untuk dinikmati hari ini. Aku paling sarankan kamu bikin Ca Bayam Telur dan Jagung Manis [#8007] karena rasanya gurih, segar, dan sangat pas dimasak cepat dengan bahan yang kamu punya.",1.34,meragukan,,Ridho,"MODE: DAFTAR
+Bahan pengguna: bayam, jagung
+- Sayur bayam dan tongkol [#9960] | kelompok 2 | kurang: tempe, ikan tongkol
+- Ca Bayam Telur dan Jagung Manis [#8007] | kelompok 2 | kurang: telur, kecap asin, kecap manis, cabai rawit
+- Salmon panggang oven dengan bayam dan jagung mashed potatoes [#5137] | kelompok 2 | kurang: salmon, kentang, cabai merah, teh garam
+- Tahu kriuk bayam merah DEBM [#808] | kelompok 2 | kurang: tahu, wortel, buncis, telur
+- Sayur bening tempe godog [#2887] | kelompok 2 | kurang: tempe, kunci"
+12,bayam dan jagung bisa dibikin apa?,gemini-3.5-flash-lite,dikunci,"Resep ini sangat pas karena memanfaatkan bayam dan jagung yang sudah kamu miliki di rumah. Cara membuatnya pun praktis, cukup iris bawang merah serta bawang putih lalu masukkan ke dalam air mendidih bersama bahan-bahan lainnya.",1.15,tidak keliru,,Ridho,"KONTEKS
+Resep: Sayur bayam dan tongkol
+Bahan pengguna: bayam, jagung
+Bahan pengguna yang dipakai resep ini: bayam, jagung
+Bahan yang masih harus dibeli: tempe, ikan tongkol
+Bahan resep: Bayam | Jagung | Tempe | Tongkol | Bawang merah | Bawang putih
+Langkah: Iris bawang merah bawang putih, masukkan ke dalam air mendidih. | Iris jagung, masukan ke dalam panci | Lalu masukan bayam. Lalu bumbui."
+13,"aku alergi udang, punya tahu dan sawi",gemini-3.5-flash-lite,bebas,"Halo! Wah, tenang saja, tahu dan sawi hijau sudah lebih dari cukup untuk bikin hidangan yang enak. Aku paling sarankan kamu bikin Tumis tahu kuning sawi [#14378] karena bahannya paling lengkap dan bisa langsung dimasak tanpa kurang apa pun!",1.68,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: tahu, sawi hijau
+- Tumis tahu kuning sawi [#14378] | kelompok 2 | kurang: tidak ada
+- Oseng sawi tahu [#4221] | kelompok 2 | kurang: cabai rawit
+- Cah Caisim Tahu [#832] | kelompok 2 | kurang: jgn terlalu
+- Sayur toge tahu sawi baso [#1417] | kelompok 2 | kurang: bakso, tauge
+- Sawi Tahu Kuah Sederhana [#12811] | kelompok 2 | kurang: cabai rawit, tomat"
+13,"aku alergi udang, punya tahu dan sawi",gemini-3.5-flash-lite,dikunci,"Resep tumis tahu kuning sawi ini sangat pas buat kamu karena sama sekali tidak menggunakan udang dan semua bahannya sudah ada di dapurmu. Cara membuatnya juga praktis banget, cukup dengan menggoreng tahu lalu menumisnya bersama irisan bawang dan sawi hingga matang.",3.73,tidak keliru,,Ridho,"KONTEKS
+Resep: Tumis tahu kuning sawi
+Bahan pengguna: tahu, sawi hijau
+Bahan pengguna yang dipakai resep ini: tahu, sawi hijau
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: 5 buah tahu kuning kotak | 1 ikat sawi | 2 siung bawang merah | 1 siung bawang putih | secukupnya Penyedap rasa,
+Langkah: Tahu dipotong kecil lalu digoreng. | Iris bawang merah dan bawang putih serta sawi. | Panaskan minyak, masukan irisan bawang tumis sampai harum. | Masukkan tahu yg sudah digoreng tadi, sawi, berikan penyedap rasa secukupnya. | Masukkan gula merah sedikit *sesuai selera, tdk pake juga tdk apa2* | Beri air sedikit, tumis hingga matang. | Tumis tahu kuning sawi siap dihidangkan. ;)"
+14,ada labu siam doang,gemini-3.5-flash-lite,bebas,"Halo! Wah, punya labu siam di rumah pas banget buat diolah jadi hidangan yang sedap. Aku paling sarankan bikin Tumis labu siam dan telur [#13788] karena rasanya gurih dan pas banget dipadukan dengan labu siammu.",1.47,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: labu siam
+Preferensi: hanya punya bahan yang disebut, dahulukan resep yang tidak kurang bahan
+- Tumis labu siam dan telur [#13788] | kelompok 2 | kurang: telur
+- Jipang tumis udang [#11163] | kelompok 2 | kurang: udang, cabai merah
+- Tumis labu siam & bakso sapi [#6272] | kelompok 2 | kurang: bakso, cabai rawit, saus tiram
+- Tumis labu siam tempe [#3744] | kelompok 2 | kurang: tempe, cabai merah, lengkuas
+- Tumis labu Siam tempe [#12122] | kelompok 2 | kurang: tempe, cabai rawit, tomat"
+14,ada labu siam doang,gemini-3.5-flash-lite,dikunci,"Resep ini paling pas buat kamu karena memanfaatkan labu siam yang sudah ada di dapur. Cara membuatnya gampang banget, tinggal tumis bawang putih sampai harum lalu masukkan telur dan orak-arik.",1.23,tidak keliru,,Ridho,"KONTEKS
+Resep: Tumis labu siam dan telur
+Bahan pengguna: labu siam
+Bahan pengguna yang dipakai resep ini: labu siam
+Bahan yang masih harus dibeli: telur
+Bahan resep: 1 butir telur | Secukupnya labu siam (iris memanjang) | 3 siung bawang putih | Garam | Gula | Penyedap
+Langkah: Tumis bawang putih hingga harum, masukkan telur kemudian orak arik. | Masukkan labu siam, tambahkan sedikit air aduk rata. | Tambahkam garam, gula dan penyedap. | Koreksi rasa dan siap sajikan."
+15,punya ikan teri dan kacang tanah,gemini-3.5-flash-lite,bebas,"Halo! Wah, punya ikan teri dan kacang tanah sudah jadi modal awal yang enak banget buat bikin camilan atau teman makan nasi yang gurih. Aku paling sarankan kamu buat Balado Teri Tempe Kacang [#11705], karena rasanya yang pedas manis pasti bikin nagih, meskipun nanti kamu perlu siapkan beberapa bahan pelengkapnya ya!",2,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: ikan teri, kacang tanah
+- Orek tempe+kacang+teri simple [#2409] | kelompok 2 | kurang: tempe, cabai merah
+- Balado Teri Tempe Kacang [#11705] | kelompok 2 | kurang: tempe, cabai merah, tomat
+- Kering Tempe Teri Kacang [#10926] | kelompok 2 | kurang: tempe, cabai merah, cabai hijau
+- Tempe Menjos Cabai Hijau [#4528] | kelompok 2 | kurang: tempe, cabai hijau
+- Kering tempe,teri,kacang [#12189] | kelompok 2 | kurang: tempe, cabai rawit, daun jeruk, gula merah, terasi"
+15,punya ikan teri dan kacang tanah,gemini-3.5-flash-lite,dikunci,"Wah, resep Orek tempe+kacang+teri simple ini pas banget karena menggunakan bahan ikan teri dan kacang tanah yang sudah Bunda miliki di rumah. Cara membuatnya juga gampang banget, tinggal goreng tempe, kacang tanah, dan ikan teri hingga garing lalu campur semua bahan yang sudah dimasak.",8.15,tidak keliru,,Ridho,"KONTEKS
+Resep: Orek tempe+kacang+teri simple
+Bahan pengguna: ikan teri, kacang tanah
+Bahan pengguna yang dipakai resep ini: kacang tanah, ikan teri
+Bahan yang masih harus dibeli: tempe, cabai merah
+Bahan resep: 2 genggam kacang tanah | 1 buah tempe yg harga 4000 | 1 genggam ikan teri medan | 2 buah bawang merah | 1 siung bawang putih | 3 buah cabe merah keriting | secukupnya Garam | Minyak untuk menggoreng
+Langkah: Potong tempe sebesar korek api dan beri garam secukupnya. Iris bawang merah,cabe dan bawang putih. | Goreng tempe,kacang tanah dan ikan teri hingga garing | Goreng bawang merah dan putih terlebih dahulu,setelah setengah masak masukkan cabe merah dan goreng hingga garing | Setelah semua matang tinggal dicampur ya bunda | Difoto cuma kelihatan kacangnya krna tempe sama ikan teri ketutupan. | Selamat mencoba bunda moga suka."
+16,ada singkong sama gula merah,gemini-3.5-flash-lite,bebas,"Wah, ketemu lagi sama singkong dan gula merah, kombinasi klasik yang pasti manis dan legit! Aku paling sarankan kamu bikin Kering Tempe Gula Merah Pedas [#3348]—meskipun butuh beberapa bahan tambahan, rasanya dijamin juara kalau kamu mau sedikit repot belanja ke pasar.",1.72,meragukan,,Ridho,"MODE: DAFTAR
+Bahan pengguna: gula merah
+- Kering Tempe Gula Merah Pedas [#3348] | kelompok 2 | kurang: tempe, cabai merah, cabai rawit, kecap manis, cuka
+- TAHU GEJROT sederhana [#10579] | kelompok 2 | kurang: tahu, cabai rawit, terasi
+- Dendeng daging sapi [#11850] | kelompok 2 | kurang: daging sapi, ketumbar, ulek, asam jawa
+- Sambal ikan tongkol [#13301] | kelompok 2 | kurang: ikan tongkol, cabai rawit, daun jeruk
+- Petis udang mudah [#9612] | kelompok 2 | kurang: udang, terasi, kecap manis"
+16,ada singkong sama gula merah,gemini-3.5-flash-lite,dikunci,"Resep TAHU GEJROT sederhana ini pas banget buat kamu karena butuh gula merah yang sudah ada di dapurmu. Cara membuatnya juga praktis banget, tinggal siramkan bumbu halus di atas potongan tahu yang sudah digoreng.",7.78,tidak keliru,,Ridho,"KONTEKS
+Resep: TAHU GEJROT sederhana
+Bahan pengguna: gula merah
+Bahan pengguna yang dipakai resep ini: gula merah
+Bahan yang masih harus dibeli: tahu, cabai rawit, terasi
+Bahan resep: 1 kotak tahu | 8 biji cabe rawit | 2 siung bawang putih | Seujung jari trasi | Gula merah
+Langkah: Goreng tahu dengan minyak yg panas sampai tahu terendam | Haluskan cabe rawit bawang putih trasi dan gula merah beri garam dan sedikit penyedap tambahkan air matang secukupnya.. | Siramkan bumbu diatas potongan tahu"
+17,"punya ayam, mau yang gampang",gemini-3.5-flash-lite,bebas,Halo! Senang banget bisa bantuin kamu masak hari ini. Paling pas kalau kita bikin Ayam goreng Cihuy [#14016] karena gampang banget dan bahan-bahannya sudah lengkap di dapurmu!,5.18,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: ayam
+Preferensi: yang mudah
+- Ayam goreng Cihuy [#14016] | kelompok 2 | kurang: tidak ada
+- Ayam geprek dadakan [#2484] | kelompok 2 | kurang: tepung, bawang, cabai rawit
+- Ayam geprek Sambal Kosek [#4565] | kelompok 2 | kurang: cabai rawit, rawit ijo, minyak panas
+- Ayam kukus telur / steam egg chicken #homemadebylita [#3976] | kelompok 2 | kurang: telur
+- Ayam Geprek [#288] | kelompok 2 | kurang: cabai rawit"
+17,"punya ayam, mau yang gampang",gemini-3.5-flash-lite,dikunci,"Wah, resep Ayam goreng Cihuy ini pas banget karena kamu punya ayam dan tidak perlu repot beli bahan tambahan lagi. Kamu cukup masak ayam dengan air sampai habis saat diungkep, lalu lanjutkan dengan menggorengnya sampai matang.",1.14,tidak keliru,,Ridho,"KONTEKS
+Resep: Ayam goreng Cihuy
+Bahan pengguna: ayam
+Bahan pengguna yang dipakai resep ini: ayam
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: 1/2 ayam | Bumbu ungkep ayam(ada dipasar) ^^ | Minyak
+Langkah: Siapkan ayam cuci yg bersih lalu setelah selesai dicuci diungkep tambahkan air sampai air habis dimasak | Setelah selesai di ungkep, sediakan minyak lalu di goreng hingga matang | Silahkan mencoba^^"
+18,ada jamur tiram dan telur,gemini-3.5-flash-lite,bebas,"Halo juga! Senang banget rasanya bisa bantu masak pas kamu lagi punya stok jamur dan telur di rumah. Untuk hari ini, aku paling sarankan kamu bikin Tumis Jamur Merang & Telur [#11980] karena bahannya sudah pas banget dan bisa langsung dimasak tanpa repot belanja lagi.",7.95,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: jamur, telur
+- Jamur goreng telur [#6740] | kelompok 2 | kurang: tidak ada
+- Tumis Jamur Merang & Telur [#11980] | kelompok 2 | kurang: tidak ada
+- Jamur + telur orak arik tumis saus tiram [#4109] | kelompok 2 | kurang: saus tiram, cabai rawit
+- Sup Jamur n Telur Obat Pilek Huuh..haah..😂😂 [#4178] | kelompok 2 | kurang: cabai rawit
+- Sup Jamur Enoki Telur Pedas #recook [#6781] | kelompok 2 | kurang: cabai rawit, minyak wijen, saus tiram"
+18,ada jamur tiram dan telur,gemini-3.5-flash-lite,dikunci,"Resep jamur goreng telur ini sangat pas karena semua bahannya sudah lengkap dan tidak perlu ada yang dibeli lagi. Cara memasaknya pun seru, kita tinggal mencelupkan jamur yang sudah direndam ke dalam kocokan telur sebelum digoreng di dalam minyak panas.",1.23,tidak keliru,,Ridho,"KONTEKS
+Resep: Jamur goreng telur
+Bahan pengguna: jamur, telur
+Bahan pengguna yang dipakai resep ini: jamur, telur
+Bahan yang masih harus dibeli: tidak ada
+Bahan resep: 250 gr jamur merang | 5 buah bawang putih / 3 sendok teh Bubuk bawang | 1 butir telur | secukupnya garam | secukupnya minyak goreng | 250 gr jamur merang | 5 buah bawang putih / 3 sendok teh Bubuk bawang | 1 butir telur | secukupnya garam | secukupnya minyak goreng | 250 gr jamur merang | 5 buah bawang putih / 3 sendok teh Bubuk bawang | 1 butir telur | secukupnya garam | secukupnya minyak goreng
+Langkah: Suwir jamur sesuai selera.cuci dengan air mengakir dan tiriskan. | Haluskan bawang putih dengan garam. Boleh diuleg atau diblender. Campur air. Tes rasa, kemudian rendam jamur lebih kurang 15-30 menit. | Saran : apabila bumbu anda terlalu asin maka jgn merendam terlalu lama, tp jika tdk terlalu asin boleh sampai 30 menit. | Saring jamur, tiriskan. Masukkan telur ke dalam mangkok, aduk. Kemudian masukkan jamur. | Siapkan minyak ke dalam panci. Jika anda lebih suka gurih maka masaklah dg api sedang dg waktu lama hingga kecoklatan, tp jika lbh suka agak basah maka masak dg api sedang hingga kekuningan. | Haluskan bawang putih dengan garam. Boleh diuleg atau diblender. Campur air. Tes rasa, kemudian rendam jamur lebih kurang 15-30 menit. | Saran : apabila bumbu anda terlalu asin maka jgn merendam terlalu lama, tp jika tdk terlalu asin boleh sampai 30 menit. | Saring jamur, tiriskan. Masukkan telur ke dalam mangkok, aduk. Kemudian masukkan jamur. | Siapkan minyak ke dalam panci. Jika anda lebih suka gurih maka masaklah dg api sedang dg waktu lama hingga kecoklatan, tp jika lbh suka agak basah maka masak dg api sedang hingga kekuningan. | Haluskan bawang putih dengan garam. Boleh diuleg atau diblender. Campur air. Tes rasa, kemudian rendam jamur lebih kurang 15-30 menit. | Saran : apabila bumbu anda terlalu asin maka jgn merendam terlalu lama, tp jika tdk terlalu asin boleh sampai 30 menit. | Saring jamur, tiriskan. Masukkan telur ke dalam mangkok, aduk. Kemudian masukkan jamur. | Siapkan minyak ke dalam panci. Jika anda lebih suka gurih maka masaklah dg api sedang dg waktu lama hingga kecoklatan, tp jika lbh suka agak basah maka masak dg api sedang hingga kekuningan."
+19,"punya tepung terigu, pisang, susu",gemini-3.5-flash-lite,bebas,"Halo! Wah, dari tepung terigu, pisang, dan susu yang kamu punya, kita bisa bikin camilan manis yang enak banget. Aku paling sarankan kamu buat Tempe selimut terigu [#14003], tapi kalau mau diolah jadi pisang goreng tepung pakai susu juga bisa jadi ide seru!",4.35,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: tepung terigu
+- Tempe selimut terigu [#14003] | kelompok 2 | kurang: tempe, daun bawang
+- Telur Dadar Crispy [#10485] | kelompok 2 | kurang: telur
+- Udang goreng kribo [#8359] | kelompok 2 | kurang: udang, bahan tepung, tepung maizena
+- Crispy chicken fillet [#1516] | kelompok 2 | kurang: ayam, tepung bumbu, tepung, tepung maizena
+- Tahu balut [#144] | kelompok 2 | kurang: tahu"
+19,"punya tepung terigu, pisang, susu",gemini-3.5-flash-lite,dikunci,"Wah, resep Telur Dadar Crispy ini pas banget buat kamu karena butuh tepung terigu yang sudah ada di dapurmu. Cara membuatnya gampang banget, cukup kocok telur dan royco, campur terigu, lalu tuang ke teflon sampai matang dan menguning.",1.69,tidak keliru,,Ridho,"KONTEKS
+Resep: Telur Dadar Crispy
+Bahan pengguna: tepung terigu
+Bahan pengguna yang dipakai resep ini: tepung terigu
+Bahan yang masih harus dibeli: telur
+Bahan resep: 1 butir telur | 1 bungkus royco | Terigu (secukupnya)
+Langkah: Kocok telur dan royco secukupnya. (Sesuai selera) | Masukkan terigu secukupnya. | Aduk kembali hingga tercampur rata. | Tuang bahan-bahan ke teflon, tunggu hingga matang dan menguning. Balikkan. | Telur dadar akan menjadi crispy di bagian sisi-sisinya. Angkat. | Telur dadar crispy siap untuk dimakan."
+20,"hati ayam sama kentang ada nih, pedas dong",gemini-3.5-flash-lite,bebas,"Halo! Asyik banget punya hati ayam dan kentang, pas banget buat diolah jadi menu pedas favoritmu. Aku paling sarankan bikin Sambal kentang+ati ayam simpel [#792] karena bumbunya pas dan rasanya dijamin nendang!",1.27,tidak keliru,,Ridho,"MODE: DAFTAR
+Bahan pengguna: hati ayam, kentang
+Preferensi: suka pedas
+- Tempe,kentang hati ampela balado [#14555] | kelompok 2 | kurang: tempe, jeruk nipis, cabai merah, tomat
+- Balado kentang ati ampela telor ceplok [#9911] | kelompok 2 | kurang: telur ceplok, kecap manis, daun salam, cabai merah
+- Balado ati ayam petai [#14586] | kelompok 2 | kurang: ampela, pete, cabai rawit, cabai merah, kemiri, bawang bombay
+- Sambal goreng kentang ati ampela ayam [#885] | kelompok 2 | kurang: daun salam, lengkuas, santan, cabai merah, cabai rawit, kemiri
+- Sambal kentang+ati ayam simpel [#792] | kelompok 0 | kurang: ati, ampela ayam, cabai merah, daun salam"
+20,"hati ayam sama kentang ada nih, pedas dong",gemini-3.5-flash-lite,dikunci,"Resep Tempe,kentang hati ampela balado pas banget buat kamu karena bahan hati ayam dan kentangnya sudah tersedia di rumah. Cara membuatnya cukup mudah, yaitu dengan merebus hati ampela sampai matang lalu dipotong kotak sebelum digoreng.",1.41,tidak keliru,,Ridho,"KONTEKS
+Resep: Tempe,kentang hati ampela balado
+Bahan pengguna: hati ayam, kentang
+Bahan pengguna yang dipakai resep ini: hati ayam, kentang
+Bahan yang masih harus dibeli: tempe, jeruk nipis, cabai merah, tomat
+Bahan resep: 5 buah hati ampela | 3 buah kentang | 1/2 papan tempe | Secukupnya minyak goreng dan penyedap | 1/2 sdt air jeruk nipis dan garam | Bahan halus | 15 buah cabe merah kriting | 6 butir bawang merah | 2 butir bawang putih | 2 Buah tomat
+Langkah: Siapkan semua bahan,potong kecil tempe dan kentang,hati ampela direbus dulu sampai matang baru potong kotak dan kasih perasan jeruk nipis dan garam👌 | Panaskan minyak goreng tempe terlebih dahulu,baru kentang dan yang terakhir hati ampela (waktu ngegoreng sebaiknya di tutup ya biar ga meledak) | Ulek bahan halus,setelah semuanya selesai goreng bahan halus sampai matang dan terakhir kasih penyedap dengan perasan air jeruk nipis biar tambah segerrr 👌 | Tata di piring saji siap di santap deh😉"

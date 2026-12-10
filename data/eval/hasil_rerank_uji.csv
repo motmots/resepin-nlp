@@ -1,0 +1,13 @@
+metrik,dari,ke,selisih,p,p Holm,signifikan
+MRR,K0 BM25 (kalimat),"K4 kelompok + coverage a=0,5 (chatbot)",0.13,0.0003,0.0008,True
+MRR,K1 BM25 (bahan saja),"K2 coverage a=0,5",-0.008,0.5268,0.5268,False
+MRR,K1 BM25 (bahan saja),K3 kelompok peran,0.139,0.0002,0.0008,True
+MRR,K1 BM25 (bahan saja),"K4 kelompok + coverage a=0,5 (chatbot)",0.139,0.0002,0.0008,True
+nDCG@10,K0 BM25 (kalimat),"K4 kelompok + coverage a=0,5 (chatbot)",0.285,0.0,0.0,True
+nDCG@10,K1 BM25 (bahan saja),"K2 coverage a=0,5",-0.042,0.0,0.0,True
+nDCG@10,K1 BM25 (bahan saja),K3 kelompok peran,0.292,0.0,0.0,True
+nDCG@10,K1 BM25 (bahan saja),"K4 kelompok + coverage a=0,5 (chatbot)",0.292,0.0,0.0,True
+bahan kurang (5 teratas),K0 BM25 (kalimat),"K4 kelompok + coverage a=0,5 (chatbot)",0.343,0.0941,0.1754,False
+bahan kurang (5 teratas),K1 BM25 (bahan saja),"K2 coverage a=0,5",-0.686,0.0,0.0,True
+bahan kurang (5 teratas),K1 BM25 (bahan saja),K3 kelompok peran,0.737,0.0,0.0,True
+bahan kurang (5 teratas),K1 BM25 (bahan saja),"K4 kelompok + coverage a=0,5 (chatbot)",0.347,0.0877,0.1754,False

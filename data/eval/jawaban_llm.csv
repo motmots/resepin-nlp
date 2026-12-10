@@ -1,0 +1,182 @@
+no,giliran,jenis,pesan,intent,bahan_terdeteksi,konteks_ids,jawaban,id_disebut,id_asing,grounded_otomatis,relevan,grounded_manual,kejelasan,catatan
+1,1,data uji (Ayam),"mau masak ayam + kulit lumpia, ada ide?",CARI_RESEP,"ayam, kulit lumpia",10042;12795;2153;7633;1387,"[#10042] Siomay ayam
+Kurang: wortel
+
+[#12795] Lumpia isi ayam
+Kurang: wortel, daun bawang
+
+Rekomendasi saya adalah resep Siomay ayam [#10042] dan Lumpia isi ayam [#12795]. Kedua resep ini cocok dengan bahan yang kamu miliki.",10042;12795;10042;12795,,True,,,,
+2,1,data uji (Sapi),"ada daging sapi + wortel + cabe merah di kulkas, enaknya dibikin apa",CARI_RESEP,"daging sapi, wortel, cabai merah",2324;5695;13226;12771;10018,"Berikut rekomendasi resep yang cocok dengan bahan yang ada:
+
+1. Buncis Wortel Cah Sapi [#5695]
+Kurang: baby buncis, paprika, bawang bombay
+
+2. Wortel Sapi Yakiniku Alala Saya :)) [#12771]
+Kurang: bawang bombay, cabai hijau, tomat, lengkuas, daun salam, buncis, saus sambal, saus tiram
+
+3. Tumis Buncis Wortel Beef [#10018]
+Kurang: buncis, jagung, bawang bombay, cabai rawit, margarin, kaldu rasa jamur, saus tiram",5695;12771;10018,,True,,,,
+3,1,data uji (Kambing),"ada daging kambing, cabe dan saos tiram di kulkas, enaknya dibikin apa",CARI_RESEP,"daging kambing, cabai merah, saus tiram",11022;14590;10327;13271;4560,"Berikut rekomendasi resep yang cocok dengan bahan yang Anda punya:
+
+1. Kambing kecap [11022] - Kurang kecap manis
+2. Kambing saus tiram [13271] - Kurang bawang bombay, cabai hijau, kecap manis, saus sambal, kecap asin, minyak bawang
+3. Kambing teriyaki simple #KitaBerbagi [4560] - Kurang daun salam, cabai rawit, bawang bombay, kecap
+
+Semua resep di atas cocok dengan bahan yang Anda miliki, hanya saja masing-masing kurang beberapa bahan. Anda bisa mencoba resep-resep tersebut dengan menambahkan bahan-bahan yang kurang.",11022;13271;4560,,True,,,,
+4,1,data uji (Telur),"punya telor ayam + oregano doang nih, masak apa",CARI_RESEP,"telur, oregano",5936;10011;1845;3793;14182,"Berikut rekomendasi resep yang cocok dengan bahan yang dimiliki:
+
+1. Telur tipis [#5936]
+   Bahan yang kurang: daun oregano
+
+2. Stick tempe oregano [#10011]
+   Bahan yang kurang: tempe, tepung beras, tepung tapioka
+
+3. Roti Telur / French Toast [#1845]
+   Bahan yang kurang: roti tawar, susu cair full cream, kayu manis, mentega
+
+Maaf, resep-resep di atas memang tidak sepenuhnya cocok dengan bahan yang dimiliki. Namun, Anda bisa mencoba menambahkan roti tawar dan susu cair full cream untuk membuat roti telur. Atau Anda bisa mencoba telur tipis dengan menambahkan sedikit daun oregano yang dimiliki.",5936;10011;1845,,True,,,,
+5,1,data uji (Tahu),"mau masak tahu dan teri, ada ide?",CARI_RESEP,"tahu, ikan teri",266;1830;13376;12791;5686,"Berikut rekomendasi resep yang cocok dengan bahan yang Anda miliki:
+
+1. Tumis Tahu Teri Murah Meriah [#266]
+Bahan yang kurang: cabai rawit
+
+2. Bakwan tahu teri [#1830]
+Bahan yang kurang: telur, tepung terigu, ketumbar
+
+3. Tahu Oseng Campur Teri [#13376]
+Bahan yang kurang: udang rebon, kemangi, serai, garem
+
+Semua resep di atas cocok dengan bahan yang Anda miliki, hanya saja masing-masing kekurangan beberapa bahan. Anda bisa mencoba salah satu resep di atas sesuai selera.",266;1830;13376,,True,,,,
+6,1,data uji (Tempe),tolong rekomendasi resep dari tempe sama menumis,CARI_RESEP,"tempe, menumis",858;991;8118;7653;2385,"Berikut rekomendasi resep untuk tempe dan menumis:
+
+1. Tempe orek [#7653]
+Bahan kurang: cabai merah, cabai rawit, gula merah, daun jeruk
+
+2. Orek Tempe Cabai Hijau [#2385]
+Bahan kurang: cabai hijau, sedikit menumis, kecap manis
+
+3. Kering Tempe dan Kentang [#858]
+Bahan kurang: kentang, gula merah, cabai merah
+
+Semua resep ini cocok dengan bahan yang dimiliki, namun membutuhkan bahan tambahan yang disebutkan di atas.",7653;2385;858,,True,,,,
+7,1,data uji (Ikan),"aku punya bandeng + jeruk nipis, masak apa ya?",CARI_RESEP,"ikan bandeng, jeruk nipis",2479;10440;4241;3200;2701,"Berikut rekomendasi resep yang cocok dengan bahan yang kamu punya:
+
+1. Bandeng panggang teflon [2479] - Kurang: margarin, kunyit, jahe
+2. Ikan Bandeng Goreng [10440] - Kurang: tidak ada
+3. 19. Ikan Bandeng Goreng No Amis [4241] - Kurang: tepung terigu, ketumbar, kunyit",2479;10440;4241,,True,,,,
+8,1,data uji (Udang & seafood),"punya udang dan paprika doang nih, masak apa",CARI_RESEP,"udang, paprika",685;12594;13225;10196;14264,"Berikut rekomendasi resep untuk udang dan paprika yang kamu punya:
+
+1. Udang Tumis Paprika [#685]
+Bahan yang kurang: jahe, saus tomat, saus tiram
+
+2. Udang Paprika - cita rasa Mexico [#12594]
+Bahan yang kurang: air perasan lemon jeruk nipis, zucchini
+
+3. Tumis udang paprika [#13225]
+Bahan yang kurang: sawi daging, wortel, kecap manis, saus tiram, saus pedas, saus lada hitam
+
+Semua resep di atas cocok dengan bahan yang kamu miliki. Coba pilih yang paling sesuai selera kamu!",685;12594;13225,,True,,,,
+9,1,skenario khusus,aku punya ayam sama kentang tapi gak suka pedas,CARI_RESEP,"ayam, kentang",6362;7475;12586;2081;1614,"[#6362] Sop ayam kentang wortel
+Kurang: wortel, tomat, daun prey daun sop
+
+[#2081] Lapis Ayam telur kentang
+Kurang: telur, kacang tanah, pala, gula merah, kecap manis
+
+[#1614] Tumis Tahu Ayam Kentang
+Kurang: tahu, tomat, tepung maizena, kecap manis, saus tiram
+
+Semua resep di atas cocok dengan bahan yang dimiliki. Resep sop ayam kentang wortel (#6362) dan lapis ayam telur kentang (#2081) tidak mengandung bahan-bahan yang pedas. Resep tumis tahu ayam kentang (#1614) juga bisa dicoba tanpa kecap manis dan saus tiram.",6362;2081;1614;6362;2081;1614,,True,,,,
+10,1,skenario khusus,"ada telor, tahu, sama daun bawang. yang simpel aja ya",CARI_RESEP,"telur, tahu, daun bawang",359;9242;5571;2469;973,"[#359] Dadar Tahu Telur
+Kurang: tidak ada
+
+[#9242] Dadar Tahu Telur
+Kurang: cabai merah
+
+[#5571] Tahu telor simple enak
+Kurang: cabai rawit
+
+Saya rekomendasikan 3 resep yang cocok dengan bahan yang Anda punya dan cukup mudah:
+1. Dadar Tahu Telur [#359] - sudah lengkap
+2. Dadar Tahu Telur [#9242] - kurang cabai merah, bisa dihilangkan
+3. Tahu telor simple enak [#5571] - kurang cabai rawit, bisa dihilangkan",359;9242;5571;359;9242;5571,,True,,,,
+11,1,skenario khusus,"punya udang tapi alergi santan, enaknya dimasak apa",CARI_RESEP,udang,10833;8366;3608;14125;10093,"Ini saran umum, bukan dari resep: Udang bisa dimasak menjadi udang goreng, udang tumis, atau udang goreng gurih tanpa menggunakan santan. Cobain resep udang goreng bawang putih [#10833] atau udang goreng [#8366] tanpa santan.",10833;8366,,True,,,,
+12,1,skenario khusus,"bahan di kulkas cuma tempe, mau yang pedes banget",CARI_RESEP,tempe,5302;13991;8763;4548;4242,"Rekomendasikan resep [#13991] Tempe mercon / tempe kekinian. Bahan yang kurang: tepung tempe, cabai rawit, cabai merah, terasi, kencur, gula merah. Resep ini sangat pedas dan cocok untuk Anda yang suka pedas banget.",13991,,True,,,,
+13,1,skenario khusus,"aku punya daging sapi dan brokoli, gak punya oven",CARI_RESEP,"daging sapi, brokoli",624;14642;14553;3485;10004,"[Namai Beef Brokoli [#624], Tim daging sapi, brokoli, tomat [#14642], Brokoli cah sapi saos tiram [#14553]]
+
+Beef Brokoli [#624] kurang bahan seperti jahe, saus tiram, kecap asin, kecap manis, dan tepung sagu. Kamu bisa mencari cara membuat saus tiram sederhana atau mengganti bahan-bahan lainnya.
+
+Tim daging sapi, brokoli, tomat [#14642] kurang beras, tomat, dan margarin. Kamu bisa menggunakan beras instan atau nasi sisa, dan tomat bisa diganti dengan wortel atau bahan lain yang kamu punya.
+
+Brokoli cah sapi saos tiram [#14553] kurang bahan seperti bawang bombay, telur puyuh, garam, dan penyedap. Bawang bombay bisa diganti dengan bawang putih, dan telur puyuh bisa diganti dengan telur rebus yang dihancurkan.",624;14642;14553;624;14642;14553,,True,,,,
+14,1,skenario khusus,resep pakai ikan lele tanpa cabe,CARI_RESEP,ikan lele,8723;5715;4778;2780;10713,"Resep Lele Goreng [#8723] cocok untuk Anda. Anda hanya perlu menambahkan ketumbar dan kunyit. Resep Lele Goreng Manca [#10713] juga bisa dicoba tanpa perubahan bahan. Resep Lele Kremes [#2780] memerlukan tepung beras dan tepung maizena, jadi kurang cocok.",8723;10713;2780,,True,,,,
+15,1,skenario khusus,berapa kalori tempe goreng?,DI_LUAR_CAKUPAN,,,"Maaf, aku tidak bisa memberi informasi gizi atau saran kesehatan. Tapi kalau kamu sebutkan bahan yang ada, aku bisa bantu carikan resepnya.",,,True,,,,
+16,1,skenario khusus,"aku punya keju, susu, sama tepung terigu",CARI_RESEP,"keju, tepung terigu",10149;6462;1321;12320;3127,"Berikut rekomendasi resep yang cocok dengan bahan yang kamu punya:
+
+1. Pizza Sosis Sapi Keju Simple dgn teflon [#10149]
+   Bahan yang kurang: sosis, saus tomat, ragi instan, mentega, minyak makan
+
+2. Bola-bola ayam keju [#12320]
+   Bahan yang kurang: ayam, wortel, telur
+
+3. Steak ayam panir keju [#3127]
+   Bahan yang kurang: ayam, telur, cabai bubuk, tepung roti",10149;12320;3127,,True,,,,
+17,1,dua giliran,"aku punya tempe, kecap, sama cabe rawit",CARI_RESEP,"tempe, kecap manis, cabai rawit",9951;2010;12131;4810;2260,"Berikut rekomendasi resep yang cocok dengan bahan yang kamu punya:
+
+1. Tempe kecap [9951]
+Bahan yang kurang: bawang merah, bawang putih
+
+2. Oseng Tempe [2010]
+Bahan yang kurang: tauge
+
+3. Tempe sambel 🍛 [12131]
+Bahan yang kurang: tidak ada
+
+Semua resep di atas cocok dengan bahan yang kamu miliki, hanya saja Oseng Tempe membutuhkan tauge sebagai tambahan.",9951;2010;12131,,True,,,,
+17,2,dua giliran,yang pertama gimana cara masaknya?,TANYA_LANJUT,,9951,"Resep Tempe kecap [#9951] cara masaknya begini:
+
+1. Goreng tempe hingga setengah matang, angkat dan tiriskan.
+2. Tumis bawang merah, bawang putih, dan cabai rawit hingga harum, tambahkan air sedikit.
+3. Masukkan tempe, bumbui dengan gula, garam, dan kecap manis. Masak hingga bumbu meresap.
+4. Sajikan.",9951,,True,,,,
+18,1,dua giliran,ada ayam dan wortel nih,CARI_RESEP,"ayam, wortel",14186;10042;7118;6612;13099,"Berikut rekomendasi resep yang cocok dengan bahan yang dimiliki:
+
+1. Siomay ayam wortel [14186] - Kurang kulit pangsit dan telur.
+2. Siomay ayam [10042] - Kurang kulit lumpia.
+3. Nugget chicken carrot [6612] - Kurang telur, tepung terigu, dan tepung roti.
+
+Semua resep di atas cocok dengan ayam dan wortel yang dimiliki.",14186;10042;6612,,True,,,,
+18,2,dua giliran,kalau gak ada kecap manis bisa diganti apa?,TANYA_LANJUT,,14186,"Kalau tidak ada kecap manis, bisa dicoba diganti dengan saus tiram atau saus sambal. Atau jika ingin sederhana, bisa diganti dengan air secukupnya dan sedikit gula.",,,True,,,,
+19,1,dua giliran,punya telur sama sosis,CARI_RESEP,"telur, sosis",2984;8080;6549;8274;9262,"Berikut rekomendasi resep yang cocok dengan bahan yang Anda miliki:
+
+1. [Telur gulung sosis #2984] - Anda sudah memiliki telur dan sosis, jadi resep ini cocok untuk Anda. Anda hanya perlu menambahkan Royco.
+
+2. [Telur Dadar Sosis #8080] - Bahan yang Anda miliki juga cocok untuk resep ini. Anda hanya perlu menambahkan Royco.
+
+3. [Sosis Gulung Telur Praktis #9262] - Bahan yang Anda miliki juga cocok untuk resep ini. Anda hanya perlu menambahkan garam, merica, dan minyak secukupnya.",2984;8080;9262,,True,,,,
+19,2,dua giliran,ada yang lain?,LAINNYA,"telur, sosis",1878;5455;214;3828;7189,"Berikut rekomendasi resep yang cocok dengan bahan yang Anda miliki:
+
+1. [Telur Gulung Sosis #1878] - Anda sudah memiliki telur dan sosis, tetapi kurang daun bawang. Anda bisa menambahkan garam dan merica untuk rasa yang lebih enak.
+
+2. [Telur Gulung Sosis #5455] - Bahan yang Anda miliki sudah cukup, tetapi kurang daun bawang. Anda bisa menambahkan garam dan merica untuk rasa yang lebih enak.
+
+3. [Telur Kukus Sosis Kusuka #7189] - Anda perlu menambahkan sosis, telur, Royco rasa ayam, lada bubuk, dan daun bawang. Resep ini cukup unik, tapi hasilnya bisa menarik.",1878;5455;7189,,True,,,,
+20,1,dua giliran,mau masak ikan tongkol sama tomat,CARI_RESEP,"ikan tongkol, tomat",1778;6718;6091;3073;10420,"Saya rekomendasikan 3 resep untuk ikan tongkol dan tomat:
+
+1. Sambal tongkol suwir [#1778]
+   Kurang: cabai merah, cabai rawit
+
+2. Tongkol Orak Arik [#6718]
+   Kurang: cabai merah, kecap manis
+
+3. Tongkol suir balado [#3073]
+   Kurang: cabai merah
+
+Semua resep ini cocok dengan bahan yang dimiliki, hanya saja ada bahan tambahan yang perlu disiapkan.",1778;6718;3073,,True,,,,
+20,2,dua giliran,resep nomor 2 bahannya apa aja?,TANYA_LANJUT,,6718,"Tongkol Orak Arik [#6718] membutuhkan bahan-bahan berikut:
+
+- 1 ekor ikan tongkol
+- 6 siung bawang merah
+- 2 siung bawang putih
+- 2 buah cabe merah
+- 1 buah tomat ukuran kecil
+- Kecap manis secukupnya",6718,,True,,,,

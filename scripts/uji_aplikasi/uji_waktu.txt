@@ -1,0 +1,4 @@
+Daftar ide oleh kode (102 pertanyaan uji): 0.01-0.08 detik, median 0.04
+Jawaban LLM gemini:gemini-3.5-flash-lite: median 2.4 detik (102 jawaban)
+Jawaban LLM ollama:gemma3:4b: median 4.5 detik (102 jawaban)
+Jawaban LLM ollama:qwen2.5:7b: median 7.0 detik (102 jawaban)

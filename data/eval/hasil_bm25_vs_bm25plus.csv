@@ -1,0 +1,7 @@
+tahap,metrik,BM25,BM25+,p (Wilcoxon)
+tanpa re-rank,bahan kurang,3.71,4.11,0.0
+tanpa re-rank,nDCG@10,0.663,0.804,0.0
+tanpa re-rank,MRR,0.86,0.935,0.0098
+dengan re-rank,bahan kurang,4.053,4.047,0.0843
+dengan re-rank,nDCG@10,0.948,0.97,0.0776
+dengan re-rank,MRR,0.99,0.99,1.0

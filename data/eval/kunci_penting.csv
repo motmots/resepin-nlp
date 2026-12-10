@@ -1,0 +1,101 @@
+kode,id,judul,bahan,frekuensi,n_sejenis,pembanding,rentang
+P001,7424,Fusili spicy tuna,serai,0.027,37,spicy,0-20%
+P002,8203,Oseng granat kambing,jahe,0.2941,34,kambing oseng,20-40%
+P003,3411,Sate goreng kambing 💓,margarin,0.2174,23,goreng kambing sate,20-40%
+P004,7133,Tongseng ayam,daun salam,0.6667,30,ayam tongseng,60-80%
+P005,6201,Sup Telur AK LiTel,brokoli,0.1351,37,sup telur,0-20%
+P006,12523,Terik Sapi Solo,daun salam,0.9565,23,terik,80-100%
+P007,11176,Ayam bumbu kuning,pala,0.0417,48,ayam kuning,0-20%
+P008,6659,Ayam Tepung KFC super gurih,tepung terigu,0.3111,45,ayam tepung,20-40%
+P009,5839,Sapi lada hitam,saus tiram,0.7717,127,hitam lada sapi,60-80%
+P010,13274,Udang bakar madu,saus tomat,0.4286,35,bakar udang,40-60%
+P011,7421,Pesmol Ikan Nila,gula merah,0.1515,33,ikan pesmol,0-20%
+P012,3429,Pesmol ikan mas bertelur,kunyit,0.9394,33,ikan pesmol,80-100%
+P013,427,Ayam bakar padang,daun jeruk,0.3729,59,ayam bakar,20-40%
+P014,1408,Sambal goreng udang petai,cabai merah,0.8784,74,goreng sambal udang,80-100%
+P015,5485,Telur orak arik sosis bakso,bawang bombay,0.1742,132,arik orak telur,0-20%
+P016,10980,Udang goreng mentega,saus tiram,0.5185,27,goreng mentega udang,40-60%
+P017,4132,Dorang bumbu woku,daun jeruk,0.8235,34,woku,80-100%
+P018,5820,Risoles mozarella smoke beef,tepung terigu,0.8667,15,risoles,80-100%
+P019,10537,Sempol ayam sehat,telur,1.0,19,ayam sempol,80-100%
+P020,13049,Pindang Patin Palembang,cabai merah,0.6176,34,patin pindang,60-80%
+P021,10688,Sapi Lada Hitam,kecap asin,0.1969,127,hitam lada sapi,0-20%
+P022,13315,Kanji Rumbi (Bubur Ayam Aceh),kayu manis,0.2222,18,aceh,20-40%
+P023,3666,Soto Udang Medan #pr_homemadestreetfood,tauge,0.1538,26,medan,0-20%
+P024,11287,Ayam Goreng Tepung,tepung terigu,0.4348,23,ayam goreng tepung,40-60%
+P025,3219,Kari telur tahu ala rumahan,daun salam,0.6154,26,kare tahu,60-80%
+P026,6194,Sup Iga Sapi 🐄,kayu manis,0.3919,74,iga sapi sup,20-40%
+P027,4973,Sate Klathak Maknyuss 🍡🐐 #Kitaberbagi,daging kambing,0.6241,415,sate,60-80%
+P028,10385,Nugget Tahu,wortel,0.8077,26,nugget tahu,80-100%
+P029,1783,Tumis tahu Tauge #Bandung_RecookSariutamikimdonghwa,tomat,0.4038,52,tahu tauge tumis,40-60%
+P030,11193,Rendang ala emak #kitaberbagi,ketumbar,0.57,100,rendang,40-60%
+P031,13221,Beef Teriyaki,bawang bombay,0.875,120,beef teriyaki,80-100%
+P032,1969,Tumis Sate Kambing😋,kayu manis,0.0115,260,kambing sate,0-20%
+P033,5607,Ayam Lada Hitam #NoMSG,paprika,0.2414,29,ayam hitam lada,20-40%
+P034,1066,Sup kornet sapi simpel 🐴,bakso,0.0829,217,sapi sup,0-20%
+P035,14091,Tongseng sapi,kecap manis,0.8404,94,sapi tongseng,80-100%
+P036,8149,Mangut Lele kemangi,ketumbar,0.5,40,mangut,40-60%
+P037,13789,Tumis udang dan udang krispi,wortel,0.149,255,tumis udang,0-20%
+P038,2827,Tumis nanas udang pete pedas,daun jeruk,0.0353,255,tumis udang,0-20%
+P039,8373,Kari Kambing Bengali aka Mutton Kosha,jintan,0.3784,37,kambing kare,20-40%
+P040,10433,Rawon sapi maknyos,lengkuas,0.8286,35,rawon sapi,80-100%
+P041,7785,Sop Marak(sup arab),jintan,0.4375,16,marak,40-60%
+P042,106,Tumis toge tahu bakso,gula merah,0.0553,217,tahu tumis,0-20%
+P043,10912,Sop tulang daging sapi,kentang,0.6286,70,daging sapi sup,60-80%
+P044,10420,Ikan Tongkol Balado / Tongkol Pedas,cabai rawit,0.6,55,balado ikan,60-80%
+P045,4229,Brokoli Sapi Lada Hitam,saus tiram,0.7734,128,lada sapi,60-80%
+P046,6425,Tahu Fantasi,wortel,0.9259,27,fantasi tahu,80-100%
+P047,3690,Tongseng Praktis,tomat,0.7348,396,tongseng,60-80%
+P048,12951,Beef Teriyaki,saus sambal,0.0583,120,beef teriyaki,0-20%
+P049,13539,The Best Ayam Goreng Mentega,kecap asin,0.1818,22,ayam goreng mentega,0-20%
+P050,955,Ayam Woku bikin rindu,daun salam,0.625,16,ayam woku,60-80%
+P051,9321,Botok Bilis dan Tempe,tomat hijau,0.0303,33,botok,0-20%
+P052,14438,Sop kambing,jahe,0.5797,138,kambing sup,40-60%
+P053,263,Sambal Goreng Tempe Kering,cabai rawit,0.6047,43,goreng sambal tempe,60-80%
+P054,6933,Lodeh kacang & ceker ayam,kunyit,0.5,40,lodeh,40-60%
+P055,6987,Mendol Tempe,ketumbar,0.4483,29,mendol tempe,40-60%
+P056,9891,Sop Ikan Patin,daun bawang,0.5714,42,ikan sup,40-60%
+P057,11380,Tongseng kering daging kambing,kemiri,0.6471,17,daging kambing tongseng,60-80%
+P058,10917,Ayam Jerit Pedas Kemangi,kencur,0.0588,34,ayam kemangi,0-20%
+P059,1869,Burger beef family,pala,0.2,15,beef burger,20-40%
+P060,14553,Brokoli cah sapi saos tiram,bawang bombay,0.5,42,cah sapi,40-60%
+P061,2680,Sate Sapi,gula merah,0.4528,53,sapi sate,40-60%
+P062,11674,Petai goreng sambal udang,tomat,0.4459,74,goreng sambal udang,40-60%
+P063,8165,Asem asem daging,tomat,0.4054,37,asem daging,40-60%
+P064,5361,Rendang kambing pedas manis,lengkuas,0.72,100,rendang,60-80%
+P065,14681,Kari Kambing Khas Aceh,serai,0.1667,18,aceh,0-20%
+P066,9643,Tongseng kambing #kitaberbagi,lengkuas,0.6032,247,kambing tongseng,60-80%
+P067,8617,Gurame Asam Manis,daun bawang,0.2857,21,asam gurame manis,20-40%
+P068,4685,"Semur Tahu, Kentang, dan Telur",kemiri,0.7561,41,semur tahu telur,60-80%
+P069,8931,Kering tempe kacang,cabai merah,0.75,24,kacang kering tempe,60-80%
+P070,1517,Tempe bacem panggang no MSG,gula merah,0.8022,91,bacem tempe,80-100%
+P071,7849,Semur telur ayam,pala,0.3059,85,semur telur,20-40%
+P072,711,Bakso sapi homemade,putih telur,0.2762,105,bakso sapi,20-40%
+P073,10989,Tahu Puyuh Bumbu Petis,santan,0.1212,33,puyuh tahu,0-20%
+P074,10264,Sop susu buntut sapi (sop betawi),margarin,0.25,16,buntut sapi,20-40%
+P075,7394,Tempe mendoan,daun bawang,0.819,105,mendoan tempe,80-100%
+P076,6591,"Brongkos toLo, tahu dan tetelan sapi",ketumbar,0.2424,33,sapi tahu,20-40%
+P077,5093,Udang goreng tepung saos tartar,tepung bumbu,0.4746,59,goreng tepung udang,40-60%
+P078,4293,Gulai bandeng dan tahu,kemiri,0.6364,22,gulai tahu,60-80%
+P079,14296,Pizza Kambing homemade #KitaBerbagi,saus tomat,0.3571,28,pizza,20-40%
+P080,6179,Tempe Mendoan,daun bawang,0.819,105,mendoan tempe,80-100%
+P081,8413,Buffallo Chicken Wings,saus sambal,0.4211,19,chicken wings,40-60%
+P082,14223,Gulai ikan gabus panggang,kunyit,0.8776,49,gulai ikan,80-100%
+P083,9668,Tahu gejrot,cabai rawit,0.8,25,gejrot tahu,80-100%
+P084,11808,Daging sapi bumbu rujak,kemiri,0.5833,36,rujak,40-60%
+P085,13170,Sambal Goreng Udang Galah,cabai merah,0.8784,74,goreng sambal udang,80-100%
+P086,5814,Tumis pare telur,saus tiram,0.2927,123,telur tumis,20-40%
+P087,9501,Sapi lada hitam,saus teriyaki,0.0394,127,hitam lada sapi,0-20%
+P088,4749,Gule Kambing,kapulaga,0.3415,41,gule kambing,20-40%
+P089,13244,Ayam Bumbu Bali,cabai rawit,0.6,15,ayam bali,60-80%
+P090,9319,Tongseng Kambing,kecap manis,0.8138,247,kambing tongseng,80-100%
+P091,4897,Rica - Rica Ayam,lengkuas,0.5273,55,ayam rica,40-60%
+P092,13694,Nasi Ayam Bakar Kecap Rempah,serai,0.339,59,ayam bakar,20-40%
+P093,12276,Mie ayam dari mie instan,jahe,0.5088,57,ayam mie,40-60%
+P094,4583,Beef Teriyaki Super Simple & Enak,margarin,0.15,120,beef teriyaki,0-20%
+P095,1388,Orek tempe,kecap manis,0.766,141,orek tempe,60-80%
+P096,1692,Semur Tahu dan Telur,kecap manis,0.9024,41,semur tahu telur,80-100%
+P097,8142,Gulai Oncom Leunca,daun jeruk,0.7322,295,gulai,60-80%
+P098,4429,Opor Ayam Nyemek,kunyit,0.8254,63,ayam opor,80-100%
+P099,11275,Siomay cumi dan udang,tepung terigu,0.3611,36,siomay udang,20-40%
+P100,9359,Asam pedas ikan baung,jahe,0.3651,63,ikan pedas,20-40%

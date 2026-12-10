@@ -1,0 +1,68 @@
+﻿# Rahasia (API key)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Berkas sementara Office dan sistem
+~$*
+Thumbs.db
+.DS_Store
+*.bak
+*.bak.csv
+
+# Besar dan bisa dibuat ulang
+data/index/
+data/raw/
+
+# Memuat nama penilai
+data/eval/nilai_puas.csv
+data/eval/hasil_penilaian_llm.csv
+data/eval/hasil_penilaian_llm_manusia.csv
+data/eval/hasil_cek_ulang_bertanda.csv
+data/eval/_lama_uji_pendahuluan/
+
+# Cadangan sementara
+*.sebelum_*.csv
+
+# Berkas lokal lain
+docs/laporan_tahapan.md
+
+# Berkas lokal
+docs/
+PANDUAN_UAS.md
+presentasi/
+data/referensi/
+scripts/buat_paper.py
+scripts/buat_lampiran.py
+scripts/buat_diagram.py
+scripts/buat_lembar_cek.py
+scripts/buat_lembar_penting.py
+scripts/buat_html_cek_query.py
+scripts/buat_html_cek_relevan.py
+scripts/terapkan_lembar_cek.py
+scripts/saran_relevan.py
+scripts/verifikasi_llm.py
+scripts/revisi_laporan.py
+
+# Panduan pengisian lokal (berisi path laptop)
+data/eval/panduan_cek_tambahan.md
+data/eval/panduan_cek_ulang_bertanda.md
+data/eval/panduan_penilaian_llm.md
+data/eval/cek_tambahan.html
+data/eval/cek_ulang_bertanda.html
+data/eval/penilaian_llm.html
+data/eval/PANDUAN_CEK_RESEP_BERTANDA.md
+
+.impeccable/
+.taste-skill/
+data/eval/penilaian_komentar.html
+data/eval/kunci_penilaian_komentar.csv
+data/eval/hasil_penilaian_komentar.csv
+data/eval/panduan_penilaian_komentar.md

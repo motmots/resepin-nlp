@@ -1,0 +1,18 @@
+opor 1358 memuat santan: ['santan'] | 7360 memuat merica: []
+klaim tidak memakai: 12325, kata itu ternyata ada di teks: 0 (0.00%) []
+OK    daftar, alergi udang ([], [])
+OK    daftar, alergi udang ([], [])
+OK    daftar, alergi telur ([], [])
+OK    daftar, alergi telur ([], [])
+OK    daftar, alergi santan ([], [])
+OK    daftar, alergi santan ([], [])
+OK    daftar, alergi kacang tanah ([], [])
+OK    daftar, alergi kacang tanah ([], [])
+OK    alergi disebut dulu Ini 5 ide masakan dari tahu dan tauge. Yang paling dekat den
+    Resep **Tahu Udang Tauco** [#4162] memakai udang, jadi sebaiknya jangan dimasak kalau kamu alergi udang.  **Resep lain tanpa udang:**  1. **Tahu kecap** `#7203`      mudah · goreng · 5 bahan      🛒 kurang: cabai rawit, bawang 2. *
+OK    alergi pada resep 
+    ⚠️ Kamu bilang alergi udang, dan resep ini memakai udang. Sebaiknya jangan dimasak.  (LLM)  #### Garlic prawn / udang goreng bawang putih `#10833` sedang · tumis · 4 bahan  **Bahan:** - 1/4 kg udang s
+    (LLM)  #### Coconut Milk Oat + Ati Kambing 🐂 (MPASI 6+) `#2688` sedang · rebus · 6 bahan  **Bahan:** - 2 sdm oat (bunda pake Quaker oats quick cook yang warna biru) - 100 ml air kaldu (2 bungkus kaldu
+    (LLM)
+    Sebagai gambaran, 50 dari 63 resep sejenis **Opor ayam simple** [#1358] memakai santan.  (LLM)  _Kalau mau ganti menu, ketik "resep lain"._
+waktu daftar alergi pertama 0.21

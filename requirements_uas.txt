@@ -1,0 +1,23 @@
+# Data & EDA (sudah dipakai)
+pandas>=2.0
+pyarrow
+huggingface_hub
+matplotlib
+wordcloud
+jupyter
+openpyxl
+python-docx
+
+# Retrieval (Tugas 3)
+scikit-learn
+scipy
+rank-bm25
+sentence-transformers
+
+# LLM (Tugas 5) - hanya kalau memakai Claude API; untuk Ollama dan Gemini cukup 'requests'
+anthropic
+requests
+
+# Demo (Tugas 5) - pilih salah satu
+streamlit
+# gradio

@@ -1,0 +1,7 @@
+# Dependensi fungsi Vercel (api/index.py). Tanpa streamlit supaya bundle kecil.
+fastapi
+numpy
+pandas>=2.0
+rank-bm25
+openpyxl
+requests

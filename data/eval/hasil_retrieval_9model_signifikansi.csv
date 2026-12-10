@@ -1,0 +1,25 @@
+metrik,perbandingan,A,B,rata A,rata B,p,p Holm,"signifikan (Holm < 0,05)"
+MRR,dalam Sparse,TF-IDF,BM25,0.7065,0.8603,0.0003,0.0005,True
+MRR,dalam Sparse,TF-IDF,BM25+,0.7065,0.9348,0.0,0.0,True
+MRR,dalam Sparse,BM25,BM25+,0.8603,0.9348,0.0156,0.0156,True
+MRR,dalam Dense,e5-small,e5-base,0.3951,0.3351,0.2702,0.2702,False
+MRR,dalam Dense,e5-small,BGE-M3,0.3951,0.5919,0.0,0.0,True
+MRR,dalam Dense,e5-base,BGE-M3,0.3351,0.5919,0.0,0.0,True
+MRR,dalam Hybrid,BM25 + e5-small (RRF),BM25 + e5-small (berbobot),0.7956,0.7928,0.869,0.869,False
+MRR,dalam Hybrid,BM25 + e5-small (RRF),BM25 + BGE-M3 (RRF),0.7956,0.8394,0.0946,0.2215,False
+MRR,dalam Hybrid,BM25 + e5-small (berbobot),BM25 + BGE-M3 (RRF),0.7928,0.8394,0.0738,0.2215,False
+MRR,antar jenis (terbaik),BM25+,BGE-M3,0.9348,0.5919,0.0,0.0,True
+MRR,antar jenis (terbaik),BM25+,BM25 + BGE-M3 (RRF),0.9348,0.8394,0.0288,0.0288,True
+MRR,antar jenis (terbaik),BGE-M3,BM25 + BGE-M3 (RRF),0.5919,0.8394,0.0,0.0,True
+nDCG@10,dalam Sparse,TF-IDF,BM25,0.4477,0.6629,0.0,0.0,True
+nDCG@10,dalam Sparse,TF-IDF,BM25+,0.4477,0.8038,0.0,0.0,True
+nDCG@10,dalam Sparse,BM25,BM25+,0.6629,0.8038,0.0,0.0,True
+nDCG@10,dalam Dense,e5-small,e5-base,0.2006,0.1595,0.0436,0.0436,True
+nDCG@10,dalam Dense,e5-small,BGE-M3,0.2006,0.3381,0.0,0.0,True
+nDCG@10,dalam Dense,e5-base,BGE-M3,0.1595,0.3381,0.0,0.0,True
+nDCG@10,dalam Hybrid,BM25 + e5-small (RRF),BM25 + e5-small (berbobot),0.4981,0.5331,0.0107,0.0215,True
+nDCG@10,dalam Hybrid,BM25 + e5-small (RRF),BM25 + BGE-M3 (RRF),0.4981,0.5741,0.0,0.0,True
+nDCG@10,dalam Hybrid,BM25 + e5-small (berbobot),BM25 + BGE-M3 (RRF),0.5331,0.5741,0.0166,0.0215,True
+nDCG@10,antar jenis (terbaik),BM25+,BGE-M3,0.8038,0.3381,0.0,0.0,True
+nDCG@10,antar jenis (terbaik),BM25+,BM25 + BGE-M3 (RRF),0.8038,0.5741,0.0,0.0,True
+nDCG@10,antar jenis (terbaik),BGE-M3,BM25 + BGE-M3 (RRF),0.3381,0.5741,0.0,0.0,True

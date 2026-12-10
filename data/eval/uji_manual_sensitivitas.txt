@@ -1,0 +1,19 @@
+﻿
+== utama (70): n=70 | Friedman p=1.3e-14
+   rata-rata: Chatbot 0.706, Coverage 0.657, BM25 bahan saja 0.642, BM25+Embedding 0.578, BM25 0.505, TF-IDF 0.469, Embedding 0.414
+   Holm chatbot vs: Embedding 0.000, TF-IDF 0.000, BM25 0.000, BM25+Embedding 0.003, BM25 bahan saja 0.011, Coverage 0.011
+
+== tanpa lanjutan: n=68 | Friedman p=2.4e-13
+   rata-rata: Chatbot 0.702, Coverage 0.652, BM25 bahan saja 0.637, BM25+Embedding 0.586, BM25 0.508, TF-IDF 0.467, Embedding 0.426
+   Holm chatbot vs: Embedding 0.000, TF-IDF 0.000, BM25 0.000, BM25+Embedding 0.007, BM25 bahan saja 0.015, Coverage 0.015
+
+== tanpa bukan-cari-resep: n=66 | Friedman p=1.6e-18
+   rata-rata: Chatbot 0.749, Coverage 0.697, BM25 bahan saja 0.681, BM25+Embedding 0.572, BM25 0.503, TF-IDF 0.466, Embedding 0.411
+   Holm chatbot vs: Embedding 0.000, TF-IDF 0.000, BM25 0.000, BM25+Embedding 0.000, BM25 bahan saja 0.012, Coverage 0.012
+
+== tanpa keduanya: n=64 | Friedman p=4.8e-17
+   rata-rata: Chatbot 0.746, Coverage 0.693, BM25 bahan saja 0.677, BM25+Embedding 0.581, BM25 0.506, TF-IDF 0.464, Embedding 0.423
+   Holm chatbot vs: Embedding 0.000, TF-IDF 0.000, BM25 0.000, BM25+Embedding 0.000, BM25 bahan saja 0.015, Coverage 0.015
+
+Selisih chatbot-coverage 0.048, CI95 bootstrap [-0.021, 0.117]
+Selisih chatbot-BM25 0.201, CI95 bootstrap [0.093, 0.297]
