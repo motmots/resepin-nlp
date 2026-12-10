@@ -288,6 +288,8 @@ class Sesi:
         topik_masak = bool(dimiliki or dihindari or re.search(dialog.POLA_MASAK, t)
                            or re.search(dialog.POLA_LAGI, t) or dialog.nomor_rujukan(pesan) is not None
                            or (dialog.tanya_umum(pesan) and dialog.soal_makanan(pesan))
+                           # "ada telurnya nih": bahan berakhiran -nya tidak tertangkap ekstrak_bahan
+                           or bool(ekstrak_bahan(dialog.tanpa_akhiran(pesan))[0])
                            or (ada and dialog.jumlah_diminta(pesan))
                            or dialog.tanya_pengganti(pesan) is not None
                            or (re.search(dialog.POLA_NAMA_MASAKAN, t) and bool(set(t.split()) & b.kata_judul)))

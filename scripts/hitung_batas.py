@@ -75,7 +75,7 @@ def main() -> None:
     A = [n for n in (1, 2) if PENILAI(n)]
     if A:
         print(f"PERHATIAN: penilai {' dan '.join(map(str, A))} adalah AI, bukan manusia"
-              + (" Kedua penilai AI tidak layak disebut penilaian manusia." if len(a) == 2 else ""))
+              + (" Kedua penilai AI tidak layak disebut penilaian manusia." if len(A) == 2 else ""))
     isi = d[["p1", "p2"]].notna()
     if "--sementara" in sys.argv:
         n = next((c for c in ("p1", "p2") if isi[c].all()), None)

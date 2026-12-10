@@ -1,0 +1,24 @@
+A. Bahan penting, batas frekuensi 83% (100 pasangan)
+frekuensi                     prediksi: bisa dilewati  prediksi: penting  jumlah
+final                                                                           
+manusia: bisa dilewati                             79                  4      83
+manusia: tidak bisa dilewati                       10                  7      17
+jumlah                                             89                 11     100
+sensitivitas 0.412 | spesifisitas 0.952 (seluruh data, bukan validasi silang)
+
+B. Kepatuhan otomatis vs juru masak (216 jawaban)
+sesuai_resep           juru masak: isi benar  juru masak: isi salah  jumlah
+patuh                                                                      
+otomatis: patuh                          131                     38     169
+otomatis: tidak patuh                     35                     12      47
+jumlah                                   166                     50     216
+
+Per model:
+sesuai_resep                                 juru masak: isi benar  juru masak: isi salah
+model                 patuh                                                              
+gemini-3.5-flash-lite otomatis: patuh                           66                      4
+                      otomatis: tidak patuh                      2                      0
+gemma3:4b             otomatis: patuh                           40                     18
+                      otomatis: tidak patuh                     12                      2
+qwen2.5:7b            otomatis: patuh                           25                     16
+                      otomatis: tidak patuh                     21                     10

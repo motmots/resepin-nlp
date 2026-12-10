@@ -1,0 +1,8 @@
+OK    aku alergi susu. ada wortel sm paprika juga -> ['wortel', 'paprika'] ['susu cair']
+OK    tanpa santan ada ayam -> ['ayam'] ['santan']
+OK    aku alergi udang, punya tahu dan sawi -> ['tahu', 'sawi hijau'] ['udang']
+OK    punya daging sapi tapi gak ada santan -> ['daging sapi'] ['santan']
+OK    tidak punya merica dan bawang bombay -> [] ['merica', 'bawang bombay']
+OK    tanpa santan, kecap -> [] ['santan', 'kecap manis']
+OK    aku tidak ada santan -> [] ['santan']
+7 dari 7

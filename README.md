@@ -252,7 +252,7 @@ Cache embedding dibuat otomatis oleh notebook yang membutuhkannya. `notebooks/06
 - Pertanyaan tips memakai resep terkait sebagai konteks, tetapi resep yang terambil kadang hanya berkaitan sebagian, sehingga jawabannya tetap bisa keliru.
 - Pemahaman pesan memakai aturan: pertanyaan takaran yang menyebut nama masakan (mis. "lagi masak soto ayam, garamnya seberapa?") kadang dibaca sebagai daftar bahan.
 - Penyaringan alergi belum lengkap. Selalu periksa sendiri bahan resepnya; chatbot ini bukan sumber informasi medis.
-- Uji pengguna dinilai oleh satu anggota kelompok. Isi jawaban LLM dinilai oleh seorang juru masak; 72 jawaban dari 24 soal pertama juga dinilai anggota kelompok kedua (`lembar_nilai_llm_manusia.xlsx`) dengan kesepakatan yang belum tinggi (kappa 0,55 untuk kebenaran isi, kappa berbobot 0,38 untuk kejelasan). `lembar_nilai_llm.xlsx` berisi penilaian LLM (Claude) yang tidak dipakai di laporan.
+- Uji pengguna dinilai oleh satu anggota kelompok. Isi jawaban LLM dinilai oleh seorang juru masak; 72 jawaban dari 24 soal pertama juga dinilai anggota kelompok kedua (`lembar_nilai_llm_manusia.xlsx`) dengan kesepakatan yang belum tinggi (kappa 0,55 untuk kebenaran isi, kappa berbobot 0,38 untuk kejelasan).
 
 ## Sumber data
 

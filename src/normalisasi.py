@@ -222,7 +222,23 @@ def ekstrak_bahan(teks: str) -> tuple[list[str], list[str]]:
 
     Bahan dianggap dihindari kalau dalam 3 kata sebelumnya ada kata negasi (tanpa, alergi, ...), atau kalau
     disambung dengan bahan yang dihindari ("tidak punya merica dan bawang bombay", "tanpa santan, kecap").
+    Negasi hanya berlaku di dalam satu kalimat ("aku alergi susu. ada wortel" -> wortel dimiliki).
     """
+    dimiliki, dihindari = [], []
+    for kalimat in re.split(r"[.!?\n]+", teks):
+        d, h = _ekstrak_kalimat(kalimat)
+        dimiliki += [b for b in d if b not in dimiliki]
+        dihindari += [b for b in h if b not in dihindari]
+    return [b for b in dimiliki if b not in dihindari], dihindari
+
+
+def _negatif(konteks: str) -> bool:
+    """Ada kata negasi di konteks, dan sesudahnya tidak ada "ada/punya" ("tanpa santan ada ayam": ayam dimiliki)."""
+    akhir = max((m.end() for neg in NEGASI for m in re.finditer(rf"\b{neg}\b", konteks)), default=None)
+    return akhir is not None and not re.search(r"\b(ada|punya)\b", konteks[akhir:])
+
+
+def _ekstrak_kalimat(teks: str) -> tuple[list[str], list[str]]:
     tokens = _token(teks.replace(",", " dan "))
     dimiliki, dihindari = [], []
     akhir_negasi = None  # posisi setelah bahan dihindari terakhir
@@ -234,14 +250,13 @@ def ekstrak_bahan(teks: str) -> tuple[list[str], list[str]]:
         if sisa and (sisa in muat_kamus() or sisa in muat_kosakata()):
             baku = muat_kamus().get(sisa, sisa)
         konteks = " ".join(tokens[max(0, i - 3):i])
-        negatif = any(re.search(rf"\b{neg}\b", konteks) for neg in NEGASI)
+        negatif = _negatif(konteks)
         if not negatif and akhir_negasi is not None and i > akhir_negasi:
             negatif = set(tokens[akhir_negasi:i]) <= {"dan", "sama", "atau", "juga", "serta", "maupun"}
         akhir_negasi = i + n if negatif else None
         target = dihindari if negatif else dimiliki
         if baku not in target:
             target.append(baku)
-    dimiliki = [b for b in dimiliki if b not in dihindari]
     return dimiliki, dihindari
 
 
